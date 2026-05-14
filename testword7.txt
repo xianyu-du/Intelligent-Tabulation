@@ -1,0 +1,1227 @@
+2026-05-07 11:19:44.433224 | [XML] table count in document.xml: 11
+2026-05-07 11:19:44.433913 | [XML] marker count: <w:gridSpan>=214 <w:vMerge>=3 <w:sdt>=0
+2026-05-07 11:19:44.436230 | [XML] table=0 rows=17 cols=8 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.436774 | [XML] table=1 rows=6 cols=3 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.437657 | [XML] table=2 rows=6 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.438523 | [XML] table=3 rows=6 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.440007 | [XML] table=4 rows=9 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.444652 | [XML] table=5 rows=47 cols=16 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.444856 | [XML] table=6 rows=2 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.445081 | [XML] table=7 rows=4 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.445815 | [XML] table=8 rows=8 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.446525 | [XML] table=9 rows=7 cols=2 gridSpan=0 vMerge=0
+2026-05-07 11:19:44.447362 | [XML] table=10 rows=4 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.150406 | [XML] table count in document.xml: 11
+2026-05-07 11:19:46.151349 | [XML] marker count: <w:gridSpan>=214 <w:vMerge>=3 <w:sdt>=0
+2026-05-07 11:19:46.154837 | [XML] table=0 rows=17 cols=8 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.155683 | [XML] table=1 rows=6 cols=3 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.157093 | [XML] table=2 rows=6 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.158394 | [XML] table=3 rows=6 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.160223 | [XML] table=4 rows=9 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.166582 | [XML] table=5 rows=47 cols=16 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.166809 | [XML] table=6 rows=2 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.167090 | [XML] table=7 rows=4 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.167955 | [XML] table=8 rows=8 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.168894 | [XML] table=9 rows=7 cols=2 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.170007 | [XML] table=10 rows=4 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:19:46.171357 | [Process] table=0 logical shape=(17,8)
+2026-05-07 11:19:46.171804 | [Process] table=1 logical shape=(6,3)
+2026-05-07 11:19:46.172135 | [Process] table=2 logical shape=(6,6)
+2026-05-07 11:19:46.172213 | [Process] table=3 logical shape=(6,6)
+2026-05-07 11:19:46.172272 | [Process] table=0 split into 2 subtables
+2026-05-07 11:19:46.172327 | [Process] table=4 logical shape=(9,6)
+2026-05-07 11:19:46.172385 | [Process] table=5 logical shape=(47,16)
+2026-05-07 11:19:46.172606 | [Process] table=6 logical shape=(2,1)
+2026-05-07 11:19:46.172643 | [Process] table=6 split into 1 subtables
+2026-05-07 11:19:46.172690 | [Process] table=1 split into 1 subtables
+2026-05-07 11:19:46.172736 | [Process] table=8 logical shape=(8,1)
+2026-05-07 11:19:46.172808 | [Process] table=9 logical shape=(7,2)
+2026-05-07 11:19:46.172879 | [Process] table=2 split into 1 subtables
+2026-05-07 11:19:46.172927 | [Process] table=3 split into 1 subtables
+2026-05-07 11:19:46.172974 | [Process] table=0 type=right-group ranges=[(0, 1), (1, 17)] merged_fields=33
+2026-05-07 11:19:46.173064 | [Process] table=4 split into 1 subtables
+2026-05-07 11:19:46.173112 | [Process] table=5 split into 5 subtables
+2026-05-07 11:19:46.173197 | [Process] table=7 logical shape=(4,1)
+2026-05-07 11:19:46.173242 | [Process] table=6 type=vertical_paragraph range=[0,2) title=水平、贡献、效益（摘要，限400字以内）
+2026-05-07 11:19:46.173471 | [Process] table=1 type=down range=[0,6) ai_fields=3 fill_fields=3 header_row=0
+2026-05-07 11:19:46.173532 | [Process] table=8 split into 5 subtables
+2026-05-07 11:19:46.173566 | [Process] table=8 type=vertical_paragraph range=[0,2) title=个人发表、出版学术、技术论文、著作计划
+2026-05-07 11:19:46.174395 | [Process] table=2 type=down range=[0,6) ai_fields=6 fill_fields=6 header_row=0
+2026-05-07 11:19:46.174504 | [Process] table=3 type=down range=[0,6) ai_fields=6 fill_fields=6 header_row=0
+2026-05-07 11:19:46.174573 | [AI-single] fields=33 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.175301 | [Process] table=4 type=down range=[0,9) ai_fields=6 fill_fields=6 header_row=0
+2026-05-07 11:19:46.175508 | [Process] table=5 down detect title-row header switch: header_row=1, fields=['起止时间', '学习、工作单位', '学历、学位、职务、职称']
+2026-05-07 11:19:46.175585 | [Process] table=5 type=down range=[0,12) ai_fields=3 fill_fields=3 header_row=1
+2026-05-07 11:19:46.175650 | [AI-para] field=水平、贡献、效益（摘要，限400字以内） attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.176177 | [AI-multi] fields=3 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.176814 | [Process] table=9 split into 7 subtables
+2026-05-07 11:19:46.177000 | [Process] table=9 type=right-group ranges=[(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7)] merged_fields=1
+2026-05-07 11:19:46.177070 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.177553 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.178228 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.178765 | [Process] table=7 split into 2 subtables
+2026-05-07 11:19:46.178904 | [AI-multi] fields=3 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.179358 | [AI-para] field=个人发表、出版学术、技术论文、著作计划 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.179895 | [AI-single] fields=1 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:46.180452 | [Process] table=7 type=vertical_paragraph range=[0,2) title=科研项目（课题）名称
+2026-05-07 11:19:46.180728 | [AI-para] field=科研项目（课题）名称 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:19:54.226166 | [AI-single] elapsed=8.05s raw_len=29
+2026-05-07 11:19:54.226313 | [AI-single] raw_begin
+2026-05-07 11:19:54.226343 | ```json
+{
+  "公示方式": "无"
+}
+```
+2026-05-07 11:19:54.226376 | [AI-single] raw_end
+2026-05-07 11:19:54.226424 | [AI-single] json_ok keys=1
+2026-05-07 11:19:54.226451 | [Process] table=9 right-sub range=[0,1)
+2026-05-07 11:19:54.226486 | [Fill-single] direction=horizontal rows=[0,1) fields=1
+2026-05-07 11:19:54.226748 | [Process] table=9 right-sub range=[1,2)
+2026-05-07 11:19:54.226789 | [Fill-single] direction=horizontal rows=[1,2) fields=1
+2026-05-07 11:19:54.226890 | [Process] table=9 right-sub range=[2,3)
+2026-05-07 11:19:54.226917 | [Fill-single] direction=horizontal rows=[2,3) fields=1
+2026-05-07 11:19:54.227117 | [Process] table=9 right-sub range=[3,4)
+2026-05-07 11:19:54.227142 | [Fill-single] direction=horizontal rows=[3,4) fields=1
+2026-05-07 11:19:54.227908 | [Fill-single] 公示方式 -> (3,1) = 无
+2026-05-07 11:19:54.227975 | [Process] table=9 right-sub range=[4,5)
+2026-05-07 11:19:54.227999 | [Fill-single] direction=horizontal rows=[4,5) fields=1
+2026-05-07 11:19:54.228163 | [Process] table=9 right-sub range=[5,6)
+2026-05-07 11:19:54.228186 | [Fill-single] direction=horizontal rows=[5,6) fields=1
+2026-05-07 11:19:54.228273 | [Process] table=9 right-sub range=[6,7)
+2026-05-07 11:19:54.228295 | [Fill-single] direction=horizontal rows=[6,7) fields=1
+2026-05-07 11:19:54.229035 | [Process] table=10 logical shape=(4,1)
+2026-05-07 11:19:54.229076 | [Process] table=10 split into 4 subtables
+2026-05-07 11:19:54.229100 | [Process] table=10 right-group empty fields skip
+2026-05-07 11:20:03.565090 | [AI-para] elapsed=17.39s raw_len=376
+2026-05-07 11:20:03.565695 | [AI-para] raw_begin
+2026-05-07 11:20:03.565947 | 岳兰教授，复旦大学物理电子学博士，现任电子信息与电气工程学院教授、硕士生导师。在半导体材料及其器件领域具有深厚的学术水平，已在国内外核心期刊发表论文30余篇（含第一或通讯作者），授权专利10余项，出版学术专著1部，并入选贵州省及贵阳市多项高层次人才计划。
+
+科研贡献方面，长期致力于新型半导体材料及其器件的前沿技术研究，重点攻克了透明柔性薄膜晶体管、功率半导体器件等关键技术。主持包括国家自然科学基金青年项目、地区项目在内的国家级及省部级科研项目多项，在氧化物薄膜晶体管的性能调控及新型电极设计等方面取得了重要研究进展。
+
+应用效益显著，其研究成果在“新型显示用薄膜晶体管器件关键技术及应用”方面取得突破，荣获贵州省科学技术进步三等奖（排名第一）。此外，通过承担《大学物理》等多门专业课程教学及指导研究生工作，为电子信息与电气工程领域培养了高素质人才。
+2026-05-07 11:20:03.566101 | [AI-para] raw_end
+2026-05-07 11:20:03.567021 | [Process] table=6 paragraph filled len=376
+2026-05-07 11:20:11.672195 | [AI-para] elapsed=25.49s raw_len=213
+2026-05-07 11:20:11.673088 | [AI-para] raw_begin
+2026-05-07 11:20:11.673229 | 主持多项国家级、省部级及市级科研课题，主要包括：国家自然科学基金地区项目“异质多沟道结构对氧化物薄膜晶体管性能调控机理研究”；四川省科技厅面上项目“基于新型复合多层膜电极的透明可卷曲薄膜晶体管器件设计与性能研究”；贵州省科学技术厅自然科学基金项目“异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究”；贵阳市科技计划项目“介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究”；以及贵州省科学技术厅人才计划项目。
+2026-05-07 11:20:11.673351 | [AI-para] raw_end
+2026-05-07 11:20:11.674031 | [Process] table=7 paragraph filled len=213
+2026-05-07 11:20:11.674179 | [Process] table=7 type=vertical_paragraph range=[2,4) title=国内外概况、水平和发展趋势及专利情况(限400字)
+2026-05-07 11:20:11.674600 | [AI-para] field=国内外概况、水平和发展趋势及专利情况(限400字) attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:20:37.913471 | [AI-multi] elapsed=51.74s raw_len=194
+2026-05-07 11:20:37.914057 | [AI-multi] raw_begin
+2026-05-07 11:20:37.914195 | ```json
+[
+    {
+        "起止时间": "无",
+        "学术、技术组织名称": "真空协会薄膜专委会",
+        "职务": "会员"
+    },
+    {
+        "起止时间": "无",
+        "学术、技术组织名称": "四川省科技成果评价项目",
+        "职务": "技术咨询专家"
+    }
+]
+```
+2026-05-07 11:20:37.914328 | [AI-multi] raw_end
+2026-05-07 11:20:37.914515 | [AI-multi] json_ok records=2
+2026-05-07 11:20:37.914691 | [Process] table=1 down records=2 header_row=0
+2026-05-07 11:20:37.915523 | [Fill-multi] header_row=0 col_index={'起止时间': 0, '学术、技术组织名称': 1, '职务': 2}
+2026-05-07 11:20:37.916002 | [Fill-multi] row=1 col=0 field=起止时间 value=无
+2026-05-07 11:20:37.916336 | [Fill-multi] row=1 col=1 field=学术、技术组织名称 value=真空协会薄膜专委会
+2026-05-07 11:20:37.916644 | [Fill-multi] row=1 col=2 field=职务 value=会员
+2026-05-07 11:20:37.916986 | [Fill-multi] row=2 col=0 field=起止时间 value=无
+2026-05-07 11:20:37.917303 | [Fill-multi] row=2 col=1 field=学术、技术组织名称 value=四川省科技成果评价项目
+2026-05-07 11:20:37.917590 | [Fill-multi] row=2 col=2 field=职务 value=技术咨询专家
+2026-05-07 11:20:45.122572 | [AI-single] elapsed=58.95s raw_len=703
+2026-05-07 11:20:45.123165 | [AI-single] raw_begin
+2026-05-07 11:20:45.123241 | ```json
+{
+  "推荐类别": "无",
+  "姓名": "岳兰",
+  "性别": "女",
+  "出生日期": "198203",
+  "出生地": "无",
+  "民族": "无",
+  "政治面貌": "无",
+  "毕业学校": "复旦大学",
+  "所学专业": "物理电子学",
+  "最高学历": "博士",
+  "获得时间": "201401",
+  "最高学位": "博士",
+  "工作单位": "电子信息与电气工程学院",
+  "单位类型": "无",
+  "证件号码": "无",
+  "专业技术职务（称）": "教授",
+  "现任党政职务": "无",
+  "现任党政职务级别": "无",
+  "专长": "从事新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。",
+  "学科、专业领域": "生物信息",
+  "研究方向（产业）": "从事新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。",
+  "电子邮箱": "无",
+  "通讯地址": "无",
+  "手机号码": "无",
+  "是否具有博士后经历": "无",
+  "进博士后站年份": "无",
+  "是否入选国家（省）博新计划（项目）": "无",
+  "是否入选后备人选（人选批次）": "无",
+  "博导年份": "无",
+  "回国年份": "无",
+  "何处归来": "无",
+  "是否人才专项": "是",
+  "人才专项类别": "贵州省优秀青年科技人才、贵阳市高层次创新型青年科技人才、贵阳市优秀人才"
+}
+```
+2026-05-07 11:20:45.123820 | [AI-single] raw_end
+2026-05-07 11:20:45.124205 | [AI-single] json_ok keys=33
+2026-05-07 11:20:45.124535 | [Process] table=0 right-sub range=[0,1)
+2026-05-07 11:20:45.124740 | [Fill-single] direction=horizontal rows=[0,1) fields=33
+2026-05-07 11:20:45.127119 | [Fill-single] 推荐类别 -> (0,1) = 无
+2026-05-07 11:20:45.128724 | [Process] table=0 right-sub range=[1,17)
+2026-05-07 11:20:45.128846 | [Fill-single] direction=horizontal rows=[1,17) fields=33
+2026-05-07 11:20:45.131716 | [Fill-single] 姓名 -> (1,1) = 岳兰
+2026-05-07 11:20:45.133783 | [Fill-single] 性别 -> (1,3) = 女
+2026-05-07 11:20:45.135803 | [Fill-single] 出生日期 -> (1,6) = 198203
+2026-05-07 11:20:45.138098 | [Fill-single] 出生地 -> (2,1) = 无
+2026-05-07 11:20:45.139933 | [Fill-single] 民族 -> (2,3) = 无
+2026-05-07 11:20:45.142413 | [Fill-single] 政治面貌 -> (2,6) = 无
+2026-05-07 11:20:45.142802 | [Fill-single] 毕业学校 -> (3,1) = 复旦大学
+2026-05-07 11:20:45.143410 | [Fill-single] 所学专业 -> (3,6) = 物理电子学
+2026-05-07 11:20:45.144278 | [Fill-single] 最高学历 -> (4,1) = 博士
+2026-05-07 11:20:45.145649 | [Fill-single] 获得时间 -> (4,6) = 201401
+2026-05-07 11:20:45.146348 | [Fill-single] 最高学位 -> (5,1) = 博士
+2026-05-07 11:20:45.147454 | [Fill-single] 获得时间 -> (5,6) = 201401
+2026-05-07 11:20:45.147963 | [Fill-single] 工作单位 -> (6,1) = 电子信息与电气工程学院
+2026-05-07 11:20:45.148352 | [Fill-single] 单位类型 -> (6,5) = 无
+2026-05-07 11:20:45.148650 | [Fill-single] 证件号码 -> (7,1) = 无
+2026-05-07 11:20:45.148948 | [Fill-single] 专业技术职务（称） -> (7,5) = 教授
+2026-05-07 11:20:45.152129 | [Fill-single] 现任党政职务 -> (8,1) = 无
+2026-05-07 11:20:45.153445 | [Fill-single] 现任党政职务级别 -> (8,5) = 无
+2026-05-07 11:20:45.154162 | [Fill-single] 专长 -> (9,1) = 从事新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。
+2026-05-07 11:20:45.157026 | [Fill-single] 学科、专业领域 -> (9,6) = 生物信息
+2026-05-07 11:20:45.159207 | [Fill-single] 研究方向（产业） -> (10,1) = 从事新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。
+2026-05-07 11:20:45.161689 | [Fill-single] 电子邮箱 -> (10,6) = 无
+2026-05-07 11:20:45.162056 | [Fill-single] 通讯地址 -> (11,1) = 无
+2026-05-07 11:20:45.163515 | [Fill-single] 手机号码 -> (11,6) = 无
+2026-05-07 11:20:45.163813 | [Fill-single] 是否具有博士后经历 -> (12,1) = 无
+2026-05-07 11:20:45.164136 | [Fill-single] 进博士后站年份 -> (12,6) = 无
+2026-05-07 11:20:45.164369 | [Fill-single] 是否入选国家（省）博新计划（项目） -> (13,1) = 无
+2026-05-07 11:20:45.164684 | [Fill-single] 是否入选后备人选（人选批次） -> (13,6) = 无
+2026-05-07 11:20:45.164952 | [Fill-single] 博导年份 -> (14,1) = 无
+2026-05-07 11:20:45.165454 | [Fill-single] 回国年份 -> (14,6) = 无
+2026-05-07 11:20:45.165751 | [Fill-single] 何处归来 -> (15,1) = 无
+2026-05-07 11:20:45.166093 | [Fill-single] 是否人才专项 -> (15,6) = 是
+2026-05-07 11:20:45.166340 | [Fill-single] 人才专项类别 -> (16,1) = 贵州省优秀青年科技人才、贵阳市高层次创新型青年科技人才、贵阳市优秀人才
+2026-05-07 11:20:49.130506 | [AI-multi] elapsed=62.95s raw_len=153
+2026-05-07 11:20:49.131937 | [AI-multi] raw_begin
+2026-05-07 11:20:49.131974 | ```json
+[
+  {
+    "授予组织": "贵州省",
+    "奖励种类": "科学技术进步奖",
+    "获奖项目名称": "新型显示用薄膜晶体管器件关键技术及应用",
+    "获奖等级": "三等奖",
+    "排名": "1",
+    "年度": "2020"
+  }
+]
+```
+2026-05-07 11:20:49.132009 | [AI-multi] raw_end
+2026-05-07 11:20:49.132348 | [AI-multi] json_ok records=1
+2026-05-07 11:20:49.132555 | [Process] table=2 down records=1 header_row=0
+2026-05-07 11:20:49.132979 | [Fill-multi] header_row=0 col_index={'授予组织': 0, '奖励种类': 1, '获奖项目名称': 2, '获奖等级': 3, '排名': 4, '年度': 5}
+2026-05-07 11:20:49.133371 | [Fill-multi] row=1 col=0 field=授予组织 value=贵州省
+2026-05-07 11:20:49.133651 | [Fill-multi] row=1 col=1 field=奖励种类 value=科学技术进步奖
+2026-05-07 11:20:49.133803 | [Fill-multi] row=1 col=2 field=获奖项目名称 value=新型显示用薄膜晶体管器件关键技术及应用
+2026-05-07 11:20:49.133925 | [Fill-multi] row=1 col=3 field=获奖等级 value=三等奖
+2026-05-07 11:20:49.134060 | [Fill-multi] row=1 col=4 field=排名 value=1
+2026-05-07 11:20:49.134596 | [Fill-multi] row=1 col=5 field=年度 value=2020
+2026-05-07 11:21:03.510911 | [AI-multi] elapsed=77.33s raw_len=919
+2026-05-07 11:21:03.511877 | [AI-multi] raw_begin
+2026-05-07 11:21:03.512236 | ```json
+[
+    {
+        "授予组织": "国家自然科学基金",
+        "基金种类": "地区项目",
+        "基金项目名称": "异质多沟道结构对氧化物薄膜晶体管性能调控机理研究",
+        "金额（万元）": "35",
+        "担任角色": "主持",
+        "年度": "2021"
+    },
+    {
+        "授予组织": "四川省科技厅",
+        "基金种类": "自然科学基金面上项目",
+        "基金项目名称": "基于新型复合多层膜电极的透明可卷曲薄膜晶、器件设计与性能研究",
+        "金额（万元）": "20",
+        "担任角色": "主持",
+        "年度": "2025"
+    },
+    {
+        "授予组织": "贵州省科学技术厅",
+        "基金种类": "自然科学基金项目",
+        "基金项目名称": "异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究",
+        "金额（万元）": "10",
+        "担任角色": "主持",
+        "年度": "2021"
+    },
+    {
+        "授予组织": "贵州省科学技术厅",
+        "基金种类": "人才计划",
+        "基金项目名称": "岳兰（人才计划项目）",
+        "金额（万元）": "20",
+        "担任角色": "主持",
+        "年度": "2023"
+    },
+    {
+        "授予组织": "贵阳市科学技术局",
+        "基金种类": "贵阳市科技计划项目",
+        "基金项目名称": "介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究",
+        "金额（万元）": "15",
+        "担任角色": "主持",
+        "年度": "2021"
+    }
+]
+```
+2026-05-07 11:21:03.512330 | [AI-multi] raw_end
+2026-05-07 11:21:03.514031 | [AI-multi] json_ok records=5
+2026-05-07 11:21:03.514292 | [Process] table=4 down records=5 header_row=0
+2026-05-07 11:21:03.519133 | [Fill-multi] header_row=0 col_index={'授予组织': 0, '基金种类': 1, '基金项目名称': 2, '金额（万元）': 3, '担任角色': 4, '年度': 5}
+2026-05-07 11:21:03.520415 | [Fill-multi] row=1 col=0 field=授予组织 value=国家自然科学基金
+2026-05-07 11:21:03.520742 | [Fill-multi] row=1 col=1 field=基金种类 value=地区项目
+2026-05-07 11:21:03.521121 | [Fill-multi] row=1 col=2 field=基金项目名称 value=异质多沟道结构对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:21:03.521475 | [Fill-multi] row=1 col=3 field=金额（万元） value=35
+2026-05-07 11:21:03.521776 | [Fill-multi] row=1 col=4 field=担任角色 value=主持
+2026-05-07 11:21:03.522066 | [Fill-multi] row=1 col=5 field=年度 value=2021
+2026-05-07 11:21:03.522420 | [Fill-multi] row=2 col=0 field=授予组织 value=四川省科技厅
+2026-05-07 11:21:03.522971 | [Fill-multi] row=2 col=1 field=基金种类 value=自然科学基金面上项目
+2026-05-07 11:21:03.523385 | [Fill-multi] row=2 col=2 field=基金项目名称 value=基于新型复合多层膜电极的透明可卷曲薄膜晶、器件设计与性能研究
+2026-05-07 11:21:03.523696 | [Fill-multi] row=2 col=3 field=金额（万元） value=20
+2026-05-07 11:21:03.524320 | [Fill-multi] row=2 col=4 field=担任角色 value=主持
+2026-05-07 11:21:03.524976 | [Fill-multi] row=2 col=5 field=年度 value=2025
+2026-05-07 11:21:03.525578 | [Fill-multi] row=3 col=0 field=授予组织 value=贵州省科学技术厅
+2026-05-07 11:21:03.526042 | [Fill-multi] row=3 col=1 field=基金种类 value=自然科学基金项目
+2026-05-07 11:21:03.526419 | [Fill-multi] row=3 col=2 field=基金项目名称 value=异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究
+2026-05-07 11:21:03.526737 | [Fill-multi] row=3 col=3 field=金额（万元） value=10
+2026-05-07 11:21:03.527310 | [Fill-multi] row=3 col=4 field=担任角色 value=主持
+2026-05-07 11:21:03.528222 | [Fill-multi] row=3 col=5 field=年度 value=2021
+2026-05-07 11:21:03.529272 | [Fill-multi] row=4 col=0 field=授予组织 value=贵州省科学技术厅
+2026-05-07 11:21:03.529620 | [Fill-multi] row=4 col=1 field=基金种类 value=人才计划
+2026-05-07 11:21:03.530170 | [Fill-multi] row=4 col=2 field=基金项目名称 value=岳兰（人才计划项目）
+2026-05-07 11:21:03.530581 | [Fill-multi] row=4 col=3 field=金额（万元） value=20
+2026-05-07 11:21:03.530988 | [Fill-multi] row=4 col=4 field=担任角色 value=主持
+2026-05-07 11:21:03.531498 | [Fill-multi] row=4 col=5 field=年度 value=2023
+2026-05-07 11:21:03.540483 | [Fill-multi] row=5 col=0 field=授予组织 value=贵阳市科学技术局
+2026-05-07 11:21:03.541146 | [Fill-multi] row=5 col=1 field=基金种类 value=贵阳市科技计划项目
+2026-05-07 11:21:03.541721 | [Fill-multi] row=5 col=2 field=基金项目名称 value=介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:21:03.542226 | [Fill-multi] row=5 col=3 field=金额（万元） value=15
+2026-05-07 11:21:03.543284 | [Fill-multi] row=5 col=4 field=担任角色 value=主持
+2026-05-07 11:21:03.543886 | [Fill-multi] row=5 col=5 field=年度 value=2021
+2026-05-07 11:21:09.251243 | [AI-para] elapsed=83.07s raw_len=288
+2026-05-07 11:21:09.251690 | [AI-para] raw_begin
+2026-05-07 11:21:09.251756 | 岳兰教授在学术论文、技术专利及学术著作方面取得了显著成果。截至目前，已在国内外核心期刊上以第一作者或通讯作者身份发表论文30余篇，研究领域涵盖新型半导体材料及其器件的前沿技术；近期在Semiconductor Science and Technology、Solid State Electronics及Applied Physics A等国际知名期刊上发表了关于顶栅薄膜晶体管（TFT）制备与性能调控的高水平研究成果。此外，已出版学术专著1部，并获授权国家发明专利10余项（如“一种顶栅结构非晶氧化物薄膜晶体管及其制备方法”）。在教学科研领域，还发表了2篇北大核心教改论文。
+2026-05-07 11:21:09.251816 | [AI-para] raw_end
+2026-05-07 11:21:09.252176 | [Process] table=8 paragraph filled len=288
+2026-05-07 11:21:09.252423 | [Process] table=8 type=vertical_paragraph range=[2,4) title=国内外进修培训及学术、技术交流活动
+2026-05-07 11:21:09.253051 | [AI-para] field=国内外进修培训及学术、技术交流活动 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:21:12.837547 | [AI-multi] elapsed=86.66s raw_len=171
+2026-05-07 11:21:12.837953 | [AI-multi] raw_begin
+2026-05-07 11:21:12.838035 | ```json
+[
+  {
+    "专利类别": "发明专利",
+    "专利名称": "一种顶栅结构非晶氧化物薄膜晶体管及其制备方法",
+    "专利号": "ZL202010598018.1",
+    "是否授权": "是",
+    "授权国别或组织": "中国",
+    "授权日期": "202405"
+  }
+]
+```
+2026-05-07 11:21:12.838139 | [AI-multi] raw_end
+2026-05-07 11:21:12.838316 | [AI-multi] json_ok records=1
+2026-05-07 11:21:12.838446 | [Process] table=3 down records=1 header_row=0
+2026-05-07 11:21:12.839281 | [Fill-multi] header_row=0 col_index={'专利类别': 0, '专利名称': 1, '专利号': 2, '是否授权': 3, '授权国别或组织': 4, '授权日期': 5}
+2026-05-07 11:21:12.839800 | [Fill-multi] row=1 col=0 field=专利类别 value=发明专利
+2026-05-07 11:21:12.840289 | [Fill-multi] row=1 col=1 field=专利名称 value=一种顶栅结构非晶氧化物薄膜晶体管及其制备方法
+2026-05-07 11:21:12.840789 | [Fill-multi] row=1 col=2 field=专利号 value=ZL202010598018.1
+2026-05-07 11:21:12.841142 | [Fill-multi] row=1 col=3 field=是否授权 value=是
+2026-05-07 11:21:12.841499 | [Fill-multi] row=1 col=4 field=授权国别或组织 value=中国
+2026-05-07 11:21:12.841929 | [Fill-multi] row=1 col=5 field=授权日期 value=202405
+2026-05-07 11:21:22.429290 | [AI-para] elapsed=13.18s raw_len=207
+2026-05-07 11:21:22.429796 | [AI-para] raw_begin
+2026-05-07 11:21:22.429880 | 该教师无海外进修经历。在学术与技术交流方面，担任真空协会薄膜专委会会员及四川省科技成果评价项目技术咨询专家，积极参与专业领域的学术讨论与技术评审工作。同时，通过在Semiconductor Science and Technology、Solid State Electronics和Applied Physics A等国际知名期刊上发表高水平研究论文，其科研成果在半导体材料及其器件领域进行了广泛的国际学术交流。
+2026-05-07 11:21:22.429953 | [AI-para] raw_end
+2026-05-07 11:21:22.430629 | [Process] table=8 paragraph filled len=207
+2026-05-07 11:21:22.430750 | [Process] table=8 type=vertical_paragraph range=[4,6) title=个人综合评价（包括但不限于个人政治思想、职业道德、敬业精神、学术和技术水平及成就等，限1200字。）
+2026-05-07 11:21:22.431121 | [AI-para] field=个人综合评价（包括但不限于个人政治思想、职业道德、敬业精神、学术和技术水平及成就等，限1200字。） attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:21:29.290617 | [AI-para] elapsed=77.62s raw_len=312
+2026-05-07 11:21:29.291186 | [AI-para] raw_begin
+2026-05-07 11:21:29.291321 | 该研究领域聚焦于新型半导体材料及其器件（如透明柔性薄膜晶体管、功率半导体器件）的前沿技术。在学术水平方面，相关研究已达到国内外核心期刊认可度，研究者以第一或通讯作者身份在国内外核心期刊发表论文30余篇，并主持国家自然科学基金青年及地区项目、省部级项目多项，曾获贵州省科学技术进步三等奖。目前，该领域的发展趋势正向着低成本、低温制备以及高性能异质结构调控方向迈进，例如通过脉冲等离子体沉积法制备非晶ZnSnO沟道层，以及利用室温共溅射技术优化透明柔性薄膜的性能。在专利情况方面，已授权国家发明专利10余项，其中包括“一种顶栅结构非晶氧化物薄膜晶体管及其制备方法”等关键技术成果，为新型显示及电子器件的应用提供了重要的技术支撑。
+2026-05-07 11:21:29.291508 | [AI-para] raw_end
+2026-05-07 11:21:29.293252 | [Process] table=7 paragraph filled len=312
+2026-05-07 11:21:32.772991 | [AI-multi] elapsed=106.59s raw_len=137
+2026-05-07 11:21:32.773493 | [AI-multi] raw_begin
+2026-05-07 11:21:32.773768 | ```json
+[
+  {
+    "主要学历和专业技术工作经历起止时间": "201401",
+    "主要学历和专业技术工作经历学习、工作单位": "复旦大学",
+    "主要学历和专业技术工作经历学历、学位、职务、职称": "博士，物理电子学"
+  }
+]
+```
+2026-05-07 11:21:32.773875 | [AI-multi] raw_end
+2026-05-07 11:21:32.774030 | [AI-multi] json_ok records=1
+2026-05-07 11:21:32.774680 | [Process] table=5 down records=1 header_row=1
+2026-05-07 11:21:32.778722 | [Fill-multi] header_row=1 col_index={'起止时间': 0, '学习、工作单位': 3, '学历、学位、职务、职称': 10}
+2026-05-07 11:21:32.779712 | [Fill-multi] row=2 col=0 field=起止时间 value=201401
+2026-05-07 11:21:32.780263 | [Fill-multi] row=2 col=3 field=学习、工作单位 value=复旦大学
+2026-05-07 11:21:32.780542 | [Fill-multi] row=2 col=10 field=学历、学位、职务、职称 value=博士，物理电子学
+2026-05-07 11:21:32.780747 | [Process] table=5 down detect title-row header switch: header_row=13, fields=['人才项目名称', '授予单位', '授予时间', '批次']
+2026-05-07 11:21:32.780813 | [Process] table=5 type=down range=[12,20) ai_fields=4 fill_fields=4 header_row=13
+2026-05-07 11:21:32.780996 | [AI-multi] fields=4 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:21:38.505528 | [AI-para] elapsed=16.07s raw_len=390
+2026-05-07 11:21:38.506140 | [AI-para] raw_begin
+2026-05-07 11:21:38.506217 | 岳兰教授，复旦大学物理电子学博士，现任电子信息与电气工程学院教授、硕士生导师。在职业道德与敬业精神方面，拥有14年丰富的本科教学经验，始终坚持严谨治学的态度，积极开展教学改革研究，发表教改论文2篇。
+
+在学术与技术水平方面，长期从事新型半导体材料及其器件（如透明柔性薄膜晶体管、功率半导体器件等）的前沿技术研究。已在国内外核心期刊以第一作者或通讯作者身份发表论文30余篇，授权专利10余项，并出版学术专著1部，具备深厚的专业理论功底与扎实的科研实践能力。
+
+在科研成就方面，主持国家自然科学基金青年项目、地区项目及省部级项目共计7项，并荣获贵州省科学技术进步三等奖（排名第一）。凭借突出的科研成果，入选了贵州省优秀青年科技人才、贵阳市高层创新型青年科技人才及贵阳市优秀人才等多项省级与市级人才计划。此外，还担任四川省科技成果评价项目技术咨询专家及真空协会薄膜专委会会员等学术职务。
+2026-05-07 11:21:38.506288 | [AI-para] raw_end
+2026-05-07 11:21:38.506933 | [Process] table=8 paragraph filled len=390
+2026-05-07 11:21:38.507175 | [Process] table=8 right-group empty fields skip
+2026-05-07 11:22:12.516089 | [AI-multi] elapsed=39.73s raw_len=504
+2026-05-07 11:22:12.516827 | [AI-multi] raw_begin
+2026-05-07 11:22:12.516922 | ```json
+[
+  {
+    "入选人才项目情况人才项目名称": "贵州省优秀青年科技人才",
+    "入选人才项目情况授予单位": "无",
+    "入选人才项目情况授予时间": "无",
+    "入选人才项目情况批次": "无"
+  },
+  {
+    "入选人才项目情况人才项目名称": "贵阳市高层次创新型青年科技人才",
+    "入选人才项目情况授予单位": "无",
+    "入选人才项目情况授予时间": "无",
+    "入选人才项目情况批次": "无"
+  },
+  {
+    "入选人才项目情况人才项目名称": "贵阳市优秀人才",
+    "入选人才项目情况授予单位": "无",
+    "入选人才项目情况授予时间": "无",
+    "入选人才项目情况批次": "无"
+  },
+  {
+    "入选人才项目情况人才项目名称": "岳兰（人才计划项目）",
+    "入选人才项目情况授予单位": "贵州省科学技术厅",
+    "入选人才项目情况授予时间": "202305-202605",
+    "入选人才项目情况批次": "无"
+  }
+]
+```
+2026-05-07 11:22:12.516980 | [AI-multi] raw_end
+2026-05-07 11:22:12.517379 | [AI-multi] json_ok records=4
+2026-05-07 11:22:12.517466 | [Process] table=5 down records=4 header_row=13
+2026-05-07 11:22:12.518992 | [Fill-multi] header_row=13 col_index={'人才项目名称': 0, '授予单位': 5, '授予时间': 8, '批次': 14}
+2026-05-07 11:22:12.519416 | [Fill-multi] row=14 col=0 field=人才项目名称 value=贵州省优秀青年科技人才
+2026-05-07 11:22:12.519571 | [Fill-multi] row=14 col=5 field=授予单位 value=无
+2026-05-07 11:22:12.519686 | [Fill-multi] row=14 col=8 field=授予时间 value=无
+2026-05-07 11:22:12.519805 | [Fill-multi] row=14 col=14 field=批次 value=无
+2026-05-07 11:22:12.519932 | [Fill-multi] row=15 col=0 field=人才项目名称 value=贵阳市高层次创新型青年科技人才
+2026-05-07 11:22:12.520050 | [Fill-multi] row=15 col=5 field=授予单位 value=无
+2026-05-07 11:22:12.520144 | [Fill-multi] row=15 col=8 field=授予时间 value=无
+2026-05-07 11:22:12.520242 | [Fill-multi] row=15 col=14 field=批次 value=无
+2026-05-07 11:22:12.520353 | [Fill-multi] row=16 col=0 field=人才项目名称 value=贵阳市优秀人才
+2026-05-07 11:22:12.520444 | [Fill-multi] row=16 col=5 field=授予单位 value=无
+2026-05-07 11:22:12.520535 | [Fill-multi] row=16 col=8 field=授予时间 value=无
+2026-05-07 11:22:12.520624 | [Fill-multi] row=16 col=14 field=批次 value=无
+2026-05-07 11:22:12.520732 | [Fill-multi] row=17 col=0 field=人才项目名称 value=岳兰（人才计划项目）
+2026-05-07 11:22:12.520820 | [Fill-multi] row=17 col=5 field=授予单位 value=贵州省科学技术厅
+2026-05-07 11:22:12.520910 | [Fill-multi] row=17 col=8 field=授予时间 value=202305-202605
+2026-05-07 11:22:12.520997 | [Fill-multi] row=17 col=14 field=批次 value=无
+2026-05-07 11:22:12.521074 | [Process] table=5 down detect title-row header switch: header_row=21, fields=['起始时间', '终止时间', '项目（课题）名称', '经费总额', '经费来源', '担任角色及参与排名']
+2026-05-07 11:22:12.521096 | [Process] table=5 type=down range=[20,29) ai_fields=6 fill_fields=6 header_row=21
+2026-05-07 11:22:12.521236 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:22:36.567031 | [AI-multi] elapsed=24.05s raw_len=1513
+2026-05-07 11:22:36.567814 | [AI-multi] raw_begin
+2026-05-07 11:22:36.567906 | ```json
+[
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202101",
+        "主持（参与）完成的具体项目（课题）终止时间": "202412",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "异质多沟道结构对氧化物薄膜晶体管性能调控机理研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "35万",
+        "主持（参与）完成的具体项目（课题）经费来源": "国家自然科学基金地区项目",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202501",
+        "主持（参与）完成的具体项目（课题）终止时间": "202612",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "基于新型复合多层膜电极的透明可卷曲薄膜晶体、器件设计与性能研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "20万",
+        "主持（参与）完成的具体项目（课题）经费来源": "四川省科技厅（自然科学基金面上项目）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202104",
+        "主持（参与）完成的具体项目（课题）终止时间": "202403",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "10万",
+        "主持（参与）完成的具体项目（课题）经费来源": "贵州省科学技术厅（自然科学基金项目）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202305",
+        "主持（参与）完成的具体项目（课题）终止时间": "202605",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "岳兰（人才计划项目）",
+        "主持（参与）完成的具体项目（课题）经费总额": "20万",
+        "主持（参与）完成的具体项目（课题）经费来源": "贵州省科学技术厅（人才计划）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202110",
+        "主持（参与）完成的具体项目（课题）终止时间": "202412",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "15万",
+        "主持（参与）完成的具体项目（课题）经费来源": "贵阳市科学技术局（贵阳市科技计划项目）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    }
+]
+```
+2026-05-07 11:22:36.568021 | [AI-multi] raw_end
+2026-05-07 11:22:36.568198 | [AI-multi] json_ok records=5
+2026-05-07 11:22:36.568560 | [Process] table=5 down records=5 header_row=21
+2026-05-07 11:22:36.571415 | [Fill-multi] header_row=21 col_index={'起始时间': 0, '终止时间': 1, '项目（课题）名称': 2, '经费总额': 7, '经费来源': 11, '担任角色及参与排名': 14}
+2026-05-07 11:22:36.572153 | [Fill-multi] row=22 col=0 field=起始时间 value=202101
+2026-05-07 11:22:36.572589 | [Fill-multi] row=22 col=1 field=终止时间 value=202412
+2026-05-07 11:22:36.572982 | [Fill-multi] row=22 col=2 field=项目（课题）名称 value=异质多沟道结构对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:22:36.573361 | [Fill-multi] row=22 col=7 field=经费总额 value=35万
+2026-05-07 11:22:36.573729 | [Fill-multi] row=22 col=11 field=经费来源 value=国家自然科学基金地区项目
+2026-05-07 11:22:36.574028 | [Fill-multi] row=22 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:22:36.574390 | [Fill-multi] row=23 col=0 field=起始时间 value=202501
+2026-05-07 11:22:36.574779 | [Fill-multi] row=23 col=1 field=终止时间 value=202612
+2026-05-07 11:22:36.575112 | [Fill-multi] row=23 col=2 field=项目（课题）名称 value=基于新型复合多层膜电极的透明可卷曲薄膜晶体、器件设计与性能研究
+2026-05-07 11:22:36.575394 | [Fill-multi] row=23 col=7 field=经费总额 value=20万
+2026-05-07 11:22:36.575669 | [Fill-multi] row=23 col=11 field=经费来源 value=四川省科技厅（自然科学基金面上项目）
+2026-05-07 11:22:36.575952 | [Fill-multi] row=23 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:22:36.576336 | [Fill-multi] row=24 col=0 field=起始时间 value=202104
+2026-05-07 11:22:36.576653 | [Fill-multi] row=24 col=1 field=终止时间 value=202403
+2026-05-07 11:22:36.576972 | [Fill-multi] row=24 col=2 field=项目（课题）名称 value=异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究
+2026-05-07 11:22:36.577287 | [Fill-multi] row=24 col=7 field=经费总额 value=10万
+2026-05-07 11:22:36.577589 | [Fill-multi] row=24 col=11 field=经费来源 value=贵州省科学技术厅（自然科学基金项目）
+2026-05-07 11:22:36.577870 | [Fill-multi] row=24 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:22:36.578206 | [Fill-multi] row=25 col=0 field=起始时间 value=202305
+2026-05-07 11:22:36.578511 | [Fill-multi] row=25 col=1 field=终止时间 value=202605
+2026-05-07 11:22:36.578838 | [Fill-multi] row=25 col=2 field=项目（课题）名称 value=岳兰（人才计划项目）
+2026-05-07 11:22:36.579141 | [Fill-multi] row=25 col=7 field=经费总额 value=20万
+2026-05-07 11:22:36.579421 | [Fill-multi] row=25 col=11 field=经费来源 value=贵州省科学技术厅（人才计划）
+2026-05-07 11:22:36.579708 | [Fill-multi] row=25 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:22:36.580102 | [Fill-multi] row=26 col=0 field=起始时间 value=202110
+2026-05-07 11:22:36.580379 | [Fill-multi] row=26 col=1 field=终止时间 value=202412
+2026-05-07 11:22:36.580661 | [Fill-multi] row=26 col=2 field=项目（课题）名称 value=介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:22:36.581019 | [Fill-multi] row=26 col=7 field=经费总额 value=15万
+2026-05-07 11:22:36.581349 | [Fill-multi] row=26 col=11 field=经费来源 value=贵阳市科学技术局（贵阳市科技计划项目）
+2026-05-07 11:22:36.581669 | [Fill-multi] row=26 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:22:36.581885 | [Process] table=5 down detect title-row header switch: header_row=30, fields=['论文名称', '刊物名称卷（期）起止页码', '发表时间', '排名', '被SCI、EI、ISTP、SSCI、CSSCI等收录情况', '影响因子']
+2026-05-07 11:22:36.581948 | [Process] table=5 type=down range=[29,38) ai_fields=6 fill_fields=6 header_row=30
+2026-05-07 11:22:36.582084 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:22:50.905837 | [AI-multi] elapsed=14.32s raw_len=1138
+2026-05-07 11:22:50.908634 | [AI-multi] raw_begin
+2026-05-07 11:22:50.908720 | ```json
+[
+    {
+        "代表论文论文名称": "Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers",
+        "代表论文刊物名称卷（期）起止页码": "Semiconductor Science and Technology, 2024, 39(6): 065012(7pp)",
+        "代表论文发表时间": "202406",
+        "代表论文排名": "1/3",
+        "代表论文被SCI、EI、ISTP、SSCD、CSSCI等收录情况": "无",
+        "代表论文影响因子": "无"
+    },
+    {
+        "代表论文论文名称": "Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition",
+        "代表论文刊物名称卷（期）起止页码": "Solid State Electronics, 2024, 216(none): 108931(6pp)",
+        "代表论文发表时间": "202406",
+        "代表论文排名": "1/2",
+        "代表论文被SCI、EI、ISTP、SSCD、CSSCI等收录情况": "无",
+        "代表论文影响因子": "无"
+    },
+    {
+        "代表论文论文名称": "Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature",
+        "代表论文刊物名称卷（期）起止页码": "Applied Physics A, 2024, 130(406): 015012(8pp)",
+        "代表论文发表时间": "202406",
+        "代表论文排名": "5/6(通讯作者)",
+        "代表论文被SCI、EI、ISTP、SSCD、CSSCI等收录情况": "无",
+        "代表论文影响因子": "无"
+    }
+]
+```
+2026-05-07 11:22:50.908800 | [AI-multi] raw_end
+2026-05-07 11:22:50.908952 | [AI-multi] json_ok records=3
+2026-05-07 11:22:50.909069 | [Process] table=5 down records=3 header_row=30
+2026-05-07 11:22:50.911362 | [Fill-multi] header_row=30 col_index={'论文名称': 0, '刊物名称卷（期）起止页码': 3, '发表时间': 6, '排名': 9, '被SCI、EI、ISTP、SSCI、CSSCI等收录情况': 12, '影响因子': 14}
+2026-05-07 11:22:50.911940 | [Fill-multi] row=31 col=0 field=论文名称 value=Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers
+2026-05-07 11:22:50.912277 | [Fill-multi] row=31 col=3 field=刊物名称卷（期）起止页码 value=Semiconductor Science and Technology, 2024, 39(6): 065012(7pp)
+2026-05-07 11:22:50.912606 | [Fill-multi] row=31 col=6 field=发表时间 value=202406
+2026-05-07 11:22:50.912927 | [Fill-multi] row=31 col=9 field=排名 value=1/3
+2026-05-07 11:22:50.913248 | [Fill-multi] row=31 col=14 field=影响因子 value=无
+2026-05-07 11:22:50.913647 | [Fill-multi] row=32 col=0 field=论文名称 value=Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition
+2026-05-07 11:22:50.913972 | [Fill-multi] row=32 col=3 field=刊物名称卷（期）起止页码 value=Solid State Electronics, 2024, 216(none): 108931(6pp)
+2026-05-07 11:22:50.914290 | [Fill-multi] row=32 col=6 field=发表时间 value=202406
+2026-05-07 11:22:50.914609 | [Fill-multi] row=32 col=9 field=排名 value=1/2
+2026-05-07 11:22:50.914957 | [Fill-multi] row=32 col=14 field=影响因子 value=无
+2026-05-07 11:22:50.915381 | [Fill-multi] row=33 col=0 field=论文名称 value=Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature
+2026-05-07 11:22:50.915704 | [Fill-multi] row=33 col=3 field=刊物名称卷（期）起止页码 value=Applied Physics A, 2024, 130(406): 015012(8pp)
+2026-05-07 11:22:50.916020 | [Fill-multi] row=33 col=6 field=发表时间 value=202406
+2026-05-07 11:22:50.916337 | [Fill-multi] row=33 col=9 field=排名 value=5/6(通讯作者)
+2026-05-07 11:22:50.916658 | [Fill-multi] row=33 col=14 field=影响因子 value=无
+2026-05-07 11:22:50.916837 | [Process] table=5 down detect title-row header switch: header_row=39, fields=['著作名称', '出版社社址,共页', '出版时间', '排名']
+2026-05-07 11:22:50.916899 | [Process] table=5 type=down range=[38,47) ai_fields=4 fill_fields=4 header_row=39
+2026-05-07 11:22:50.917059 | [AI-multi] fields=4 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:23:18.836330 | [AI-multi] elapsed=27.92s raw_len=834
+2026-05-07 11:23:18.839664 | [AI-multi] raw_begin
+2026-05-07 11:23:18.839886 | ```json
+[
+    {
+        "代表著作著作名称": "Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers",
+        "代表著作出版社社址,共页": "Semiconductor Science and Technology, 7pp",
+        "代表著作出版时间": "202406",
+        "代表著作排名": "1/3"
+    },
+    {
+        "代表著作著作名称": "Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition",
+        "代表著作出版社社址,共页": "Solid State Electronics, 6pp",
+        "代表著作出版时间": "202406",
+        "代表著作排名": "1/2"
+    },
+    {
+        "代表著作著作名称": "Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature",
+        "代表著作出版社社址,共页": "Applied Physics A, 8pp",
+        "代表著作出版时间": "202406",
+        "代表著作排名": "5/6(通讯作者)"
+    }
+]
+```
+2026-05-07 11:23:18.840076 | [AI-multi] raw_end
+2026-05-07 11:23:18.840352 | [AI-multi] json_ok records=3
+2026-05-07 11:23:18.840578 | [Process] table=5 down records=3 header_row=39
+2026-05-07 11:23:18.846194 | [Fill-multi] header_row=39 col_index={'著作名称': 0, '出版社社址,共页': 4, '出版时间': 13, '排名': 15}
+2026-05-07 11:23:18.847589 | [Fill-multi] row=40 col=0 field=著作名称 value=Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers
+2026-05-07 11:23:18.848454 | [Fill-multi] row=40 col=4 field=出版社社址,共页 value=Semiconductor Science and Technology, 7pp
+2026-05-07 11:23:18.849248 | [Fill-multi] row=40 col=13 field=出版时间 value=202406
+2026-05-07 11:23:18.849990 | [Fill-multi] row=40 col=15 field=排名 value=1/3
+2026-05-07 11:23:18.852015 | [Fill-multi] row=41 col=0 field=著作名称 value=Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition
+2026-05-07 11:23:18.853513 | [Fill-multi] row=41 col=4 field=出版社社址,共页 value=Solid State Electronics, 6pp
+2026-05-07 11:23:18.855465 | [Fill-multi] row=41 col=13 field=出版时间 value=202406
+2026-05-07 11:23:18.856174 | [Fill-multi] row=41 col=15 field=排名 value=1/2
+2026-05-07 11:23:18.857037 | [Fill-multi] row=42 col=0 field=著作名称 value=Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature
+2026-05-07 11:23:18.857686 | [Fill-multi] row=42 col=4 field=出版社社址,共页 value=Applied Physics A, 8pp
+2026-05-07 11:23:18.858320 | [Fill-multi] row=42 col=13 field=出版时间 value=202406
+2026-05-07 11:23:18.858962 | [Fill-multi] row=42 col=15 field=排名 value=5/6(通讯作者)
+2026-05-07 11:30:18.632951 | [XML] table count in document.xml: 11
+2026-05-07 11:30:18.634583 | [XML] marker count: <w:gridSpan>=214 <w:vMerge>=3 <w:sdt>=0
+2026-05-07 11:30:18.636885 | [XML] table=0 rows=17 cols=8 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.637412 | [XML] table=1 rows=6 cols=3 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.638327 | [XML] table=2 rows=6 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.639198 | [XML] table=3 rows=6 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.640429 | [XML] table=4 rows=9 cols=6 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.644931 | [XML] table=5 rows=47 cols=16 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.645098 | [XML] table=6 rows=2 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.645302 | [XML] table=7 rows=4 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.645924 | [XML] table=8 rows=8 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.646600 | [XML] table=9 rows=7 cols=2 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.647428 | [XML] table=10 rows=4 cols=1 gridSpan=0 vMerge=0
+2026-05-07 11:30:18.648900 | [Process] table=0 logical shape=(17,8)
+2026-05-07 11:30:18.649240 | [Process] table=1 logical shape=(6,3)
+2026-05-07 11:30:18.649520 | [Process] table=2 logical shape=(6,6)
+2026-05-07 11:30:18.649574 | [Process] table=3 logical shape=(6,6)
+2026-05-07 11:30:18.649617 | [Process] table=0 split into 2 subtables
+2026-05-07 11:30:18.649670 | [Process] table=4 logical shape=(9,6)
+2026-05-07 11:30:18.649718 | [Process] table=5 logical shape=(47,16)
+2026-05-07 11:30:18.649897 | [Process] table=6 logical shape=(2,1)
+2026-05-07 11:30:18.649940 | [Process] table=7 logical shape=(4,1)
+2026-05-07 11:30:18.649991 | [Process] table=1 split into 1 subtables
+2026-05-07 11:30:18.650050 | [Process] table=8 logical shape=(8,1)
+2026-05-07 11:30:18.650120 | [Process] table=9 logical shape=(7,2)
+2026-05-07 11:30:18.650181 | [Process] table=2 split into 1 subtables
+2026-05-07 11:30:18.650240 | [Process] table=3 split into 1 subtables
+2026-05-07 11:30:18.650419 | [Process] table=0 type=right-group ranges=[(0, 1), (1, 17)] merged_fields=33
+2026-05-07 11:30:18.650910 | [Process] table=4 split into 1 subtables
+2026-05-07 11:30:18.650958 | [Process] table=5 split into 5 subtables
+2026-05-07 11:30:18.651042 | [Process] table=6 split into 1 subtables
+2026-05-07 11:30:18.651085 | [Process] table=7 split into 2 subtables
+2026-05-07 11:30:18.651127 | [Process] table=1 type=down range=[0,6) ai_fields=3 fill_fields=3 header_row=0
+2026-05-07 11:30:18.651194 | [Process] table=8 split into 5 subtables
+2026-05-07 11:30:18.651233 | [Process] table=9 split into 7 subtables
+2026-05-07 11:30:18.651275 | [Process] table=2 type=down range=[0,6) ai_fields=6 fill_fields=6 header_row=0
+2026-05-07 11:30:18.651328 | [Process] table=3 type=down range=[0,6) ai_fields=6 fill_fields=6 header_row=0
+2026-05-07 11:30:18.651386 | [AI-single] fields=33 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.653592 | [Process] table=4 type=down range=[0,9) ai_fields=6 fill_fields=6 header_row=0
+2026-05-07 11:30:18.653868 | [Process] table=5 down detect title-row header switch: header_row=1, fields=['起止时间', '学习、工作单位', '学历、学位、职务、职称']
+2026-05-07 11:30:18.653921 | [Process] table=6 type=vertical_paragraph range=[0,2) title=水平、贡献、效益（摘要，限400字以内）
+2026-05-07 11:30:18.655311 | [Process] table=7 type=vertical_paragraph range=[0,2) title=科研项目（课题）名称
+2026-05-07 11:30:18.655456 | [AI-multi] fields=3 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.656135 | [Process] table=8 type=vertical_paragraph range=[0,2) title=个人发表、出版学术、技术论文、著作计划
+2026-05-07 11:30:18.656315 | [Process] table=9 type=right-group ranges=[(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7)] merged_fields=1
+2026-05-07 11:30:18.656413 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.656845 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.657352 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.657893 | [Process] table=5 type=down range=[0,12) ai_fields=3 fill_fields=3 header_row=1
+2026-05-07 11:30:18.658026 | [AI-para] field=科研项目（课题）名称 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.658632 | [AI-para] field=水平、贡献、效益（摘要，限400字以内） attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.659058 | [AI-para] field=个人发表、出版学术、技术论文、著作计划 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.659519 | [AI-single] fields=1 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:18.659964 | [AI-multi] fields=3 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:38.436404 | [AI-para] elapsed=19.78s raw_len=141
+2026-05-07 11:30:38.436839 | [AI-para] raw_begin
+2026-05-07 11:30:38.436914 | 主持多项国家级及省部级科研课题，主要包括：异质多沟道结构对氧化物薄膜晶体管性能调控机理研究、基于新型复合多层膜电极的透明可卷曲薄膜晶体管器件设计与性能研究、异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究，以及介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究等。
+2026-05-07 11:30:38.436980 | [AI-para] raw_end
+2026-05-07 11:30:38.438233 | [Process] table=7 paragraph filled len=141
+2026-05-07 11:30:38.438323 | [Process] table=7 type=vertical_paragraph range=[2,4) title=国内外概况、水平和发展趋势及专利情况(限400字)
+2026-05-07 11:30:38.438609 | [AI-para] field=国内外概况、水平和发展趋势及专利情况(限400字) attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:30:42.836397 | [AI-multi] elapsed=24.18s raw_len=153
+2026-05-07 11:30:42.837070 | [AI-multi] raw_begin
+2026-05-07 11:30:42.837393 | ```json
+[
+  {
+    "授予组织": "贵州省",
+    "奖励种类": "科学技术进步奖",
+    "获奖项目名称": "新型显示用薄膜晶体管器件关键技术及应用",
+    "获奖等级": "三等奖",
+    "排名": "1",
+    "年度": "2020"
+  }
+]
+```
+2026-05-07 11:30:42.837482 | [AI-multi] raw_end
+2026-05-07 11:30:42.837632 | [AI-multi] json_ok records=1
+2026-05-07 11:30:42.837743 | [Process] table=2 down records=1 header_row=0
+2026-05-07 11:30:42.838591 | [Fill-multi] header_row=0 col_index={'授予组织': 0, '奖励种类': 1, '获奖项目名称': 2, '获奖等级': 3, '排名': 4, '年度': 5}
+2026-05-07 11:30:42.839093 | [Fill-multi] row=1 col=0 field=授予组织 value=贵州省
+2026-05-07 11:30:42.839446 | [Fill-multi] row=1 col=1 field=奖励种类 value=科学技术进步奖
+2026-05-07 11:30:42.839796 | [Fill-multi] row=1 col=2 field=获奖项目名称 value=新型显示用薄膜晶体管器件关键技术及应用
+2026-05-07 11:30:42.840135 | [Fill-multi] row=1 col=3 field=获奖等级 value=三等奖
+2026-05-07 11:30:42.840472 | [Fill-multi] row=1 col=4 field=排名 value=1
+2026-05-07 11:30:42.840800 | [Fill-multi] row=1 col=5 field=年度 value=2020
+2026-05-07 11:30:42.841686 | [Process] table=10 logical shape=(4,1)
+2026-05-07 11:30:42.841857 | [Process] table=10 split into 4 subtables
+2026-05-07 11:30:42.841950 | [Process] table=10 right-group empty fields skip
+2026-05-07 11:30:45.395335 | [AI-para] elapsed=26.74s raw_len=359
+2026-05-07 11:30:45.396085 | [AI-para] raw_begin
+2026-05-07 11:30:45.396415 | 岳兰教授，复旦大学物理电子学博士，现任电子信息与电气工程学院教授、硕士生导师。入选贵州省优秀青年科技人才及贵阳市高层次创新型青年科技人才等计划。
+
+学术水平方面，长期从事新型半导体材料及其器件（如透明柔性薄膜晶体管、功率半导体器件）的前沿研究，以第一作者或通讯作者在国内外核心期刊发表论文30余篇，获授权专利10余项，出版学术专著1部。
+
+科研贡献方面，主持国家自然科学基金青年项目、地区项目等国家级及省部级项目7项，并担任四川省科技成果评价专家；教学方面，拥有14年本科教学经验，承担《大学物理》等多门课程教学，发表教改论文2篇。
+
+效益与影响力方面，曾获贵州省科学技术进步三等奖（排名第1）。其在透明柔性薄膜晶体管的低温制备、脉冲等离子体沉积及电极优化等方面的研究成果，为新型显示技术的关键技术研发提供了重要支撑。
+2026-05-07 11:30:45.396553 | [AI-para] raw_end
+2026-05-07 11:30:45.397233 | [Process] table=6 paragraph filled len=359
+2026-05-07 11:30:53.074676 | [AI-single] elapsed=34.41s raw_len=29
+2026-05-07 11:30:53.075562 | [AI-single] raw_begin
+2026-05-07 11:30:53.075715 | ```json
+{
+  "公示方式": "无"
+}
+```
+2026-05-07 11:30:53.075836 | [AI-single] raw_end
+2026-05-07 11:30:53.075981 | [AI-single] json_ok keys=1
+2026-05-07 11:30:53.076112 | [Process] table=9 right-sub range=[0,1)
+2026-05-07 11:30:53.076258 | [Fill-single] direction=horizontal rows=[0,1) fields=1
+2026-05-07 11:30:53.076934 | [Process] table=9 right-sub range=[1,2)
+2026-05-07 11:30:53.077051 | [Fill-single] direction=horizontal rows=[1,2) fields=1
+2026-05-07 11:30:53.077383 | [Process] table=9 right-sub range=[2,3)
+2026-05-07 11:30:53.077502 | [Fill-single] direction=horizontal rows=[2,3) fields=1
+2026-05-07 11:30:53.078061 | [Process] table=9 right-sub range=[3,4)
+2026-05-07 11:30:53.078143 | [Fill-single] direction=horizontal rows=[3,4) fields=1
+2026-05-07 11:30:53.078579 | [Fill-single] 公示方式 -> (3,1) = 无
+2026-05-07 11:30:53.078827 | [Process] table=9 right-sub range=[4,5)
+2026-05-07 11:30:53.078930 | [Fill-single] direction=horizontal rows=[4,5) fields=1
+2026-05-07 11:30:53.079378 | [Process] table=9 right-sub range=[5,6)
+2026-05-07 11:30:53.079471 | [Fill-single] direction=horizontal rows=[5,6) fields=1
+2026-05-07 11:30:53.079706 | [Process] table=9 right-sub range=[6,7)
+2026-05-07 11:30:53.079791 | [Fill-single] direction=horizontal rows=[6,7) fields=1
+2026-05-07 11:31:02.086644 | [AI-single] elapsed=43.43s raw_len=701
+2026-05-07 11:31:02.089676 | [AI-single] raw_begin
+2026-05-07 11:31:02.089807 | ```json
+{
+  "推荐类别": "无",
+  "姓名": "岳兰",
+  "性别": "女",
+  "出生日期": "1s8203",
+  "出生地": "无",
+  "民族": "无",
+  "政治面貌": "无",
+  "毕业学校": "复旦大学",
+  "所学专业": "物理电子学",
+  "最高学历": "博士",
+  "获得时间": "201401",
+  "最高学位": "博士",
+  "工作单位": "电子信息与电气工程学院",
+  "单位类型": "无",
+  "证件号码": "无",
+  "专业技术职务（称）": "教授",
+  "现任党政职务": "无",
+  "现任党政职务级别": "无",
+  "专长": "从事新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。",
+  "学科、专业领域": "生物信息",
+  "研究方向（产业）": "新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。",
+  "电子邮箱": "无",
+  "通讯地址": "无",
+  "手机号码": "无",
+  "是否具有博士后经历": "无",
+  "进博士后站年份": "无",
+  "是否入选国家（省）博新计划（项目）": "无",
+  "是否入选后备人选（人选批次）": "无",
+  "博导年份": "无",
+  "回国年份": "无",
+  "何处归来": "无",
+  "是否人才专项": "是",
+  "人才专项类别": "贵州省优秀青年科技人才、贵阳市高层次创新型青年科技人才、贵阳市优秀人才"
+}
+```
+2026-05-07 11:31:02.089927 | [AI-single] raw_end
+2026-05-07 11:31:02.090130 | [AI-single] json_ok keys=33
+2026-05-07 11:31:02.090236 | [Process] table=0 right-sub range=[0,1)
+2026-05-07 11:31:02.090323 | [Fill-single] direction=horizontal rows=[0,1) fields=33
+2026-05-07 11:31:02.091383 | [Fill-single] 推荐类别 -> (0,1) = 无
+2026-05-07 11:31:02.091810 | [Process] table=0 right-sub range=[1,17)
+2026-05-07 11:31:02.091887 | [Fill-single] direction=horizontal rows=[1,17) fields=33
+2026-05-07 11:31:02.093340 | [Fill-single] 姓名 -> (1,1) = 岳兰
+2026-05-07 11:31:02.094117 | [Fill-single] 性别 -> (1,3) = 女
+2026-05-07 11:31:02.095679 | [Fill-single] 出生日期 -> (1,6) = 1s8203
+2026-05-07 11:31:02.097189 | [Fill-single] 出生地 -> (2,1) = 无
+2026-05-07 11:31:02.098163 | [Fill-single] 民族 -> (2,3) = 无
+2026-05-07 11:31:02.099851 | [Fill-single] 政治面貌 -> (2,6) = 无
+2026-05-07 11:31:02.100314 | [Fill-single] 毕业学校 -> (3,1) = 复旦大学
+2026-05-07 11:31:02.101133 | [Fill-single] 所学专业 -> (3,6) = 物理电子学
+2026-05-07 11:31:02.102053 | [Fill-single] 最高学历 -> (4,1) = 博士
+2026-05-07 11:31:02.102871 | [Fill-single] 获得时间 -> (4,6) = 201401
+2026-05-07 11:31:02.103419 | [Fill-single] 最高学位 -> (5,1) = 博士
+2026-05-07 11:31:02.104162 | [Fill-single] 获得时间 -> (5,6) = 201401
+2026-05-07 11:31:02.104713 | [Fill-single] 工作单位 -> (6,1) = 电子信息与电气工程学院
+2026-05-07 11:31:02.105181 | [Fill-single] 单位类型 -> (6,5) = 无
+2026-05-07 11:31:02.105654 | [Fill-single] 证件号码 -> (7,1) = 无
+2026-05-07 11:31:02.106022 | [Fill-single] 专业技术职务（称） -> (7,5) = 教授
+2026-05-07 11:31:02.106480 | [Fill-single] 现任党政职务 -> (8,1) = 无
+2026-05-07 11:31:02.106846 | [Fill-single] 现任党政职务级别 -> (8,5) = 无
+2026-05-07 11:31:02.107320 | [Fill-single] 专长 -> (9,1) = 从事新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。
+2026-05-07 11:31:02.107847 | [Fill-single] 学科、专业领域 -> (9,6) = 生物信息
+2026-05-07 11:31:02.108238 | [Fill-single] 研究方向（产业） -> (10,1) = 新型半导体材料及其器件(如透明柔性薄膜晶体管、功率半导体器件等)前沿技术的研究。
+2026-05-07 11:31:02.108748 | [Fill-single] 电子邮箱 -> (10,6) = 无
+2026-05-07 11:31:02.109136 | [Fill-single] 通讯地址 -> (11,1) = 无
+2026-05-07 11:31:02.109659 | [Fill-single] 手机号码 -> (11,6) = 无
+2026-05-07 11:31:02.110082 | [Fill-single] 是否具有博士后经历 -> (12,1) = 无
+2026-05-07 11:31:02.110596 | [Fill-single] 进博士后站年份 -> (12,6) = 无
+2026-05-07 11:31:02.110984 | [Fill-single] 是否入选国家（省）博新计划（项目） -> (13,1) = 无
+2026-05-07 11:31:02.111499 | [Fill-single] 是否入选后备人选（人选批次） -> (13,6) = 无
+2026-05-07 11:31:02.111924 | [Fill-single] 博导年份 -> (14,1) = 无
+2026-05-07 11:31:02.112549 | [Fill-single] 回国年份 -> (14,6) = 无
+2026-05-07 11:31:02.112976 | [Fill-single] 何处归来 -> (15,1) = 无
+2026-05-07 11:31:02.113550 | [Fill-single] 是否人才专项 -> (15,6) = 是
+2026-05-07 11:31:02.113871 | [Fill-single] 人才专项类别 -> (16,1) = 贵州省优秀青年科技人才、贵阳市高层次创新型青年科技人才、贵阳市优秀人才
+2026-05-07 11:31:18.984428 | [AI-para] elapsed=60.33s raw_len=271
+2026-05-07 11:31:18.988268 | [AI-para] raw_begin
+2026-05-07 11:31:18.988361 | 岳兰教授在国内外核心期刊上以第一作者或通讯作者身份发表论文30余篇，出版学术专著1部。在技术成果方面，已授权国家发明专利10余项，代表性成果包括“一种顶栅结构非晶氧化物薄膜晶体管及其制备方法”（专利号：ZL202010598018.1）。近期研究活跃，于2024年在Semiconductor Science and Technology、Solid State Electronics及Applied Physics A等国际知名期刊上发表了关于顶栅薄膜晶体管（TFT）制备与性能优化等领域的高水平论文。此外，还发表有2篇北大核心教改论文。
+2026-05-07 11:31:18.988437 | [AI-para] raw_end
+2026-05-07 11:31:18.989740 | [Process] table=8 paragraph filled len=271
+2026-05-07 11:31:18.989867 | [Process] table=8 type=vertical_paragraph range=[2,4) title=国内外进修培训及学术、技术交流活动
+2026-05-07 11:31:18.990639 | [AI-para] field=国内外进修培训及学术、技术交流活动 attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:31:21.949368 | [AI-multi] elapsed=63.29s raw_len=170
+2026-05-07 11:31:21.949765 | [AI-multi] raw_begin
+2026-05-07 11:31:21.949854 | ```json
+[
+  {
+    "专利类别": "发明专利",
+    "专利名称": "一种顶栅结构非晶氧化物薄膜晶体管及其制备方法",
+    "专利号": "ZL202010598018.1",
+    "是否授权": "是",
+    "授权国别或组织": "无",
+    "授权日期": "202405"
+  }
+]
+```
+2026-05-07 11:31:21.949952 | [AI-multi] raw_end
+2026-05-07 11:31:21.950063 | [AI-multi] json_ok records=1
+2026-05-07 11:31:21.950160 | [Process] table=3 down records=1 header_row=0
+2026-05-07 11:31:21.950812 | [Fill-multi] header_row=0 col_index={'专利类别': 0, '专利名称': 1, '专利号': 2, '是否授权': 3, '授权国别或组织': 4, '授权日期': 5}
+2026-05-07 11:31:21.951230 | [Fill-multi] row=1 col=0 field=专利类别 value=发明专利
+2026-05-07 11:31:21.951510 | [Fill-multi] row=1 col=1 field=专利名称 value=一种顶栅结构非晶氧化物薄膜晶体管及其制备方法
+2026-05-07 11:31:21.951783 | [Fill-multi] row=1 col=2 field=专利号 value=ZL202010598018.1
+2026-05-07 11:31:21.952685 | [Fill-multi] row=1 col=3 field=是否授权 value=是
+2026-05-07 11:31:21.952943 | [Fill-multi] row=1 col=4 field=授权国别或组织 value=无
+2026-05-07 11:31:21.953205 | [Fill-multi] row=1 col=5 field=授权日期 value=202405
+2026-05-07 11:31:33.624527 | [AI-multi] elapsed=74.97s raw_len=944
+2026-05-07 11:31:33.625375 | [AI-multi] raw_begin
+2026-05-07 11:31:33.625695 | ```json
+[
+    {
+        "授予组织": "国家自然科学基金",
+        "基金种类": "地区项目",
+        "基金项目名称": "异质多沟道结构对氧化物薄膜晶体管性能调控机理研究",
+        "金额（万元）": "35",
+        "担任角色": "主持",
+        "年度": "2021-2024"
+    },
+    {
+        "授予组织": "四川省科技厅",
+        "基金种类": "自然科学基金面上项目",
+        "基金项目名称": "基于新型复合多层膜电极的透明可卷曲薄膜晶、器件设计与性能研究",
+        "金额（万元）": "20",
+        "担任角色": "主持",
+        "年度": "2025-2026"
+    },
+    {
+        "授予组织": "贵州省科学技术厅",
+        "基金种类": "自然科学基金项目",
+        "基金项目名称": "异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究",
+        "金额（万元）": "10",
+        "担任角色": "主持",
+        "年度": "2021-2024"
+    },
+    {
+        "授予组织": "贵州省科学技术厅",
+        "基金种类": "人才计划",
+        "基金项目名称": "岳兰（人才计划项目）",
+        "金额（万元）": "20",
+        "担任角色": "主持",
+        "年度": "2023-2026"
+    },
+    {
+        "授予组织": "贵阳市科学技术局",
+        "基金种类": "贵阳市科技计划项目",
+        "基金项目名称": "介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究",
+        "金额（万元）": "15",
+        "担任角色": "主持",
+        "年度": "2021-2024"
+    }
+]
+```
+2026-05-07 11:31:33.625818 | [AI-multi] raw_end
+2026-05-07 11:31:33.626017 | [AI-multi] json_ok records=5
+2026-05-07 11:31:33.626189 | [Process] table=4 down records=5 header_row=0
+2026-05-07 11:31:33.627346 | [Fill-multi] header_row=0 col_index={'授予组织': 0, '基金种类': 1, '基金项目名称': 2, '金额（万元）': 3, '担任角色': 4, '年度': 5}
+2026-05-07 11:31:33.627863 | [Fill-multi] row=1 col=0 field=授予组织 value=国家自然科学基金
+2026-05-07 11:31:33.628195 | [Fill-multi] row=1 col=1 field=基金种类 value=地区项目
+2026-05-07 11:31:33.628525 | [Fill-multi] row=1 col=2 field=基金项目名称 value=异质多沟道结构对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:31:33.628859 | [Fill-multi] row=1 col=3 field=金额（万元） value=35
+2026-05-07 11:31:33.629185 | [Fill-multi] row=1 col=4 field=担任角色 value=主持
+2026-05-07 11:31:33.629523 | [Fill-multi] row=1 col=5 field=年度 value=2021-2024
+2026-05-07 11:31:33.629967 | [Fill-multi] row=2 col=0 field=授予组织 value=四川省科技厅
+2026-05-07 11:31:33.630307 | [Fill-multi] row=2 col=1 field=基金种类 value=自然科学基金面上项目
+2026-05-07 11:31:33.630728 | [Fill-multi] row=2 col=2 field=基金项目名称 value=基于新型复合多层膜电极的透明可卷曲薄膜晶、器件设计与性能研究
+2026-05-07 11:31:33.631066 | [Fill-multi] row=2 col=3 field=金额（万元） value=20
+2026-05-07 11:31:33.631406 | [Fill-multi] row=2 col=4 field=担任角色 value=主持
+2026-05-07 11:31:33.631727 | [Fill-multi] row=2 col=5 field=年度 value=2025-2026
+2026-05-07 11:31:33.632046 | [Fill-multi] row=3 col=0 field=授予组织 value=贵州省科学技术厅
+2026-05-07 11:31:33.632337 | [Fill-multi] row=3 col=1 field=基金种类 value=自然科学基金项目
+2026-05-07 11:31:33.632633 | [Fill-multi] row=3 col=2 field=基金项目名称 value=异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究
+2026-05-07 11:31:33.632925 | [Fill-multi] row=3 col=3 field=金额（万元） value=10
+2026-05-07 11:31:33.633214 | [Fill-multi] row=3 col=4 field=担任角色 value=主持
+2026-05-07 11:31:33.633528 | [Fill-multi] row=3 col=5 field=年度 value=2021-2024
+2026-05-07 11:31:33.633846 | [Fill-multi] row=4 col=0 field=授予组织 value=贵州省科学技术厅
+2026-05-07 11:31:33.634133 | [Fill-multi] row=4 col=1 field=基金种类 value=人才计划
+2026-05-07 11:31:33.634423 | [Fill-multi] row=4 col=2 field=基金项目名称 value=岳兰（人才计划项目）
+2026-05-07 11:31:33.634721 | [Fill-multi] row=4 col=3 field=金额（万元） value=20
+2026-05-07 11:31:33.635009 | [Fill-multi] row=4 col=4 field=担任角色 value=主持
+2026-05-07 11:31:33.635297 | [Fill-multi] row=4 col=5 field=年度 value=2023-2026
+2026-05-07 11:31:33.635609 | [Fill-multi] row=5 col=0 field=授予组织 value=贵阳市科学技术局
+2026-05-07 11:31:33.635900 | [Fill-multi] row=5 col=1 field=基金种类 value=贵阳市科技计划项目
+2026-05-07 11:31:33.636200 | [Fill-multi] row=5 col=2 field=基金项目名称 value=介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:31:33.636723 | [Fill-multi] row=5 col=3 field=金额（万元） value=15
+2026-05-07 11:31:33.637116 | [Fill-multi] row=5 col=4 field=担任角色 value=主持
+2026-05-07 11:31:33.637460 | [Fill-multi] row=5 col=5 field=年度 value=2021-2024
+2026-05-07 11:31:40.382674 | [AI-multi] elapsed=81.72s raw_len=135
+2026-05-07 11:31:40.383428 | [AI-multi] raw_begin
+2026-05-07 11:31:40.383731 | ```json
+[
+  {
+    "主要学历和专业技术工作经历起止时间": "无",
+    "主要学历和专业技术工作经历学习、工作单位": "复旦大学",
+    "主要学历和专业技术工作经历学历、学位、职务、职称": "博士，物理电子学，教授"
+  }
+]
+```
+2026-05-07 11:31:40.383855 | [AI-multi] raw_end
+2026-05-07 11:31:40.384000 | [AI-multi] json_ok records=1
+2026-05-07 11:31:40.384156 | [Process] table=5 down records=1 header_row=1
+2026-05-07 11:31:40.385840 | [Fill-multi] header_row=1 col_index={'起止时间': 0, '学习、工作单位': 3, '学历、学位、职务、职称': 10}
+2026-05-07 11:31:40.386336 | [Fill-multi] row=2 col=0 field=起止时间 value=无
+2026-05-07 11:31:40.386634 | [Fill-multi] row=2 col=3 field=学习、工作单位 value=复旦大学
+2026-05-07 11:31:40.386925 | [Fill-multi] row=2 col=10 field=学历、学位、职务、职称 value=博士，物理电子学，教授
+2026-05-07 11:31:40.387122 | [Process] table=5 down detect title-row header switch: header_row=13, fields=['人才项目名称', '授予单位', '授予时间', '批次']
+2026-05-07 11:31:40.387194 | [Process] table=5 type=down range=[12,20) ai_fields=4 fill_fields=4 header_row=13
+2026-05-07 11:31:40.387356 | [AI-multi] fields=4 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:31:46.781443 | [AI-para] elapsed=68.34s raw_len=327
+2026-05-07 11:31:46.782067 | [AI-para] raw_begin
+2026-05-07 11:31:46.782164 | 岳兰教授在新型半导体材料及其器件（如透明柔性薄膜晶体管、功率半导体器件）领域具有显著的学术水平。其研究成果已在国内外核心期刊发表论文30余篇，并出版学术专著1部；主持了国家自然科学基金青年项目、地区项目及多项省部级课题，曾获贵州省科学技术进步三等奖（排名第1），在相关领域具备较强的科研实力。
+
+当前该领域的研究趋势正聚焦于高性能氧化物薄膜晶体管的性能调控，重点探索异质多沟道结构、新型复合多层膜电极设计以及基于脉冲等离子体沉积法的低温制备技术，旨在推动透明、可卷曲及柔性电子器件的发展。
+
+在专利方面，已累计授权国家发明专利10余项，代表性成果如“一种顶栅结构非晶氧化物薄膜晶体管及其制备方法”等，体现了在关键材料制备与器件结构优化方面的自主创新能力。
+2026-05-07 11:31:46.782329 | [AI-para] raw_end
+2026-05-07 11:31:46.783017 | [Process] table=7 paragraph filled len=327
+2026-05-07 11:31:48.276338 | [AI-multi] elapsed=89.62s raw_len=194
+2026-05-07 11:31:48.276573 | [AI-multi] raw_begin
+2026-05-07 11:31:48.276618 | ```json
+[
+    {
+        "起止时间": "无",
+        "学术、技术组织名称": "真空协会薄膜专委会",
+        "职务": "会员"
+    },
+    {
+        "起止时间": "无",
+        "学术、技术组织名称": "四川省科技成果评价项目",
+        "职务": "技术咨询专家"
+    }
+]
+```
+2026-05-07 11:31:48.276664 | [AI-multi] raw_end
+2026-05-07 11:31:48.276719 | [AI-multi] json_ok records=2
+2026-05-07 11:31:48.276780 | [Process] table=1 down records=2 header_row=0
+2026-05-07 11:31:48.277022 | [Fill-multi] header_row=0 col_index={'起止时间': 0, '学术、技术组织名称': 1, '职务': 2}
+2026-05-07 11:31:48.277201 | [Fill-multi] row=1 col=0 field=起止时间 value=无
+2026-05-07 11:31:48.277331 | [Fill-multi] row=1 col=1 field=学术、技术组织名称 value=真空协会薄膜专委会
+2026-05-07 11:31:48.277454 | [Fill-multi] row=1 col=2 field=职务 value=会员
+2026-05-07 11:31:48.277585 | [Fill-multi] row=2 col=0 field=起止时间 value=无
+2026-05-07 11:31:48.277704 | [Fill-multi] row=2 col=1 field=学术、技术组织名称 value=四川省科技成果评价项目
+2026-05-07 11:31:48.277819 | [Fill-multi] row=2 col=2 field=职务 value=技术咨询专家
+2026-05-07 11:31:49.567409 | [AI-para] elapsed=30.58s raw_len=183
+2026-05-07 11:31:49.567890 | [AI-para] raw_begin
+2026-05-07 11:31:49.568141 | 该教师暂无海外进修或培训经历。在学术交流与技术活动方面，通过在Semiconductor Science and Technology、Solid State Electronics及Applied Physics A等国际知名期刊上发表多篇高水平研究论文，积极开展了国际化的学术成果传播与技术交流；此外，担任真空协会薄膜专委会会员，参与相关领域的专业学术组织工作。
+2026-05-07 11:31:49.568242 | [AI-para] raw_end
+2026-05-07 11:31:49.568821 | [Process] table=8 paragraph filled len=183
+2026-05-07 11:31:49.568927 | [Process] table=8 type=vertical_paragraph range=[4,6) title=个人综合评价（包括但不限于个人政治思想、职业道德、敬业精神、学术和技术水平及成就等，限1200字。）
+2026-05-07 11:31:49.569305 | [AI-para] field=个人综合评价（包括但不限于个人政治思想、职业道德、敬业精神、学术和技术水平及成就等，限1200字。） attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:32:05.675939 | [AI-para] elapsed=16.11s raw_len=369
+2026-05-07 11:32:05.677097 | [AI-para] raw_begin
+2026-05-07 11:32:05.677334 | 岳兰教授，复旦大学物理电子学博士，现任电子信息与电气工程学院教授、硕士生导师。本人政治立场坚定，具备良好的职业道德与敬业精神，入选了贵州省优秀青年科技人才、贵阳市高层次创新型青年科技人才等省级及市级人才计划。
+
+在学术与技术水平方面，长期从事新型半导体材料及其器件（如透明柔性薄膜晶体管、功率半导体器件）的前沿研究。已在国内外核心期刊以第一作者或通讯作者身份发表论文30余篇，授权国家发明专利10余项，并出版学术专著1部。科研成果显著，主持国家自然科学基金青年项目、地区项目各1项，以及省部级项目5项，曾获贵州省科学技术进步三等奖（排名第1）。
+
+在教学与专业贡献方面，拥有14年丰富的本科教学经验，承担《大学物理》等多门课程教学，并发表教改论文。同时担任四川省科技成果评价专家及真空协会薄膜专委会会员，具有良好的学术影响力与行业认可度。
+2026-05-07 11:32:05.677665 | [AI-para] raw_end
+2026-05-07 11:32:05.678878 | [Process] table=8 paragraph filled len=369
+2026-05-07 11:32:05.679109 | [Process] table=8 right-group empty fields skip
+2026-05-07 11:32:12.228372 | [AI-multi] error=Error code: 400 - {'error': 'Failed to parse input at pos 0: <|channel>thought\n*   Task: Information Extraction.\n    *   Target Fields (Table Headers):\n        1.  `入选人才项目情况人才项目名称` (Talent Project Name)\n        2.  `入选人才项目情况授予单位` (Granting Unit/Organization)\n        3.  `入选人才项目情况授予时间` (Award Date/Time)\n        4.  `入选人才项目情况批次` (Batch/Round)\n    *   Input Data: A JSON object containing a teacher\'s profile (`teacher_profile`).\n    *   Output Format: A JSON array of dictionaries. Each dictionary must contain all fields. Use "无" for missing values.\n\n    *   `personal_info`: Name: 岳兰, Title: 教授, etc.\n    *   `professional_summary`:\n        *   `teaching_experience`: "...入选**贵州省优秀青年科技人才**、**贵阳市高层次创新型青年科技人才**、**贵阳市优秀人才**等人才计划。"\n    *   `representative_research_projects`:\n        *   Project 1: `source_category`: "国家自然科学基金地区项目", `name`: "异质多沟道结构对氧化物薄膜晶体管性能调控机理研究"... (This is a research project, not necessarily an "人才计划" in the sense of a talent program award, but let\'s check others).\n        *   Project 4: `source_category`: "**贵州省科学技术厅（人才计划）**", `name`: "**岳兰（人才的计划项目）**", `duration`: "202305-202605". This looks like a talent project.\n    *   `representative_achievements`:\n        *   Award: "贵州省科学技术进步三等奖" (This is an award, not a talent program).\n\n    *   **Record 1:**\n        *   Name: 贵州省优秀青年科技人才\n        *   Unit: 贵州省 (implied by the name)\n        *   Time: 无\n        *   Batch: 无\n    *   **Record 2:**\n        *   Name: 贵阳市高层次创新型青年科技人才\n        *   Unit: 贵阳市 (implied by the name)\n        *   Time: 无\n        *   Batch: 无\n    *   **Record 3:**\n        *   Name: 贵阳市优秀人才\n        *   Unit: 贵阳市 (implied by the name)\n        *   Time: 无\n        *   Batch: 无\n    *   **Record 4 (from research projects):**\n        *   Name: 岳兰（人才计划项目） [Note: The text says "岳兰（人才计划项目）" under source category "贵州省科学技术厅（人才计划）"]\n        *   Unit: 贵州省科学技术厅\n        *   Time: 202305 (start date) or just the duration range? Usually, for talent programs, we look for a specific award year. The project duration is 202305-202605. Let\'s use "202305" as a proxy if no other date exists, but usually, it\'s better to stick to what\'s explicitly stated.\n        *   Batch: 无\n\n    Let\'s refine the extraction based on `teaching_experience`:\n    1.  `入选人才项目情况人才项目名称`: "贵州省优秀青年科技人才", `授予单位`: "贵州省", `授予时间`: "无", `批次`: "无"\n    2.  `入选人才项目情况人才项目名称`: "贵阳市高层次创新型青年科技人才", `授予单位`: "贵阳市", `授予时间`: "无", `批次`: "无"\n    3.  `入选人才项目情况人才项目名称`: "贵阳市优秀人才", `授予单位`: "贵阳市", `授予时间`: "无", `批次`: "无"\n\n    Let\'s check the research projects again:\n    `source_category`: "贵州省科学技术厅（人才计划）", `name`: "岳兰（人才计划项目）". This is a bit redundant with the first three, but it provides a unit. However, the first three are clearly listed as "入选...人才计划".\n\n    Let\'s look for more:\n    `representative_research_projects` -> `source_category`: "贵州省科学技术厅（人才计划）", `name`: "岳兰（人才计划项目）". This is likely the same thing or a specific project within that program. I will include it if it\'s distinct. Actually, looking at the text: "入选...等人才计划" refers to the titles.\n\n    *   Record 1:\n        *   Name: 贵州省优秀青年科技人才\n        *   Unit: 贵州省\n        *   Time: 无\n        *   Batch: 无\n    *   Record 2:\n        *   Name: 贵阳市高层次创新型青年科技人才\n        *   Unit: 贵阳市\n        *   Time: 无\n        *   Batch: 无\n    *   Record 3:\n        *   Name: 贵阳市优秀人才\n        *   Unit: 贵阳市\n        *   Time: 无\n        *   Batch: 无\n\n    Wait, looking at `representative_research_projects` again:\n    `source_category`: "贵州省科学技术厅（人才计划）", `name`: "岳兰（人才计划项目）". This is a specific project entry. I\'ll include it as well if it fits the schema.\n\n    Let\'s check for any other talent programs. No others found.\n\n    *   `入选人才项目情况人才项目名称`\n    *   `入选人才项目情况授予单位`\n    *   `入选人才项目情况授予时间`\n    *   `入选人才项目情况批次`\n\n    Record 1: {"入选人才项目情况人才项目名称": "贵州省优秀青年科技人才", "入选人才项目情况授予单位": "贵州省", "入选人才项目情况授予时间": "无", "入选人才项目情况批次": "无"}\n    Record 2: {"入选人才项目情况人才项目名称": "贵阳市高层次创新型青年科技人才", "入选人才项目情况授予单位": "贵阳市", "入选人才项目情况授予时间": "无", "入选人才项目情况批次": "无"}\n    Record 3: {"入选人才项目情况人才项目名称": "贵阳市优秀人才", "入选人才项目情况授予单位": "贵阳市", "入选人才项目情况授予时间": "无", "入选人才项目情况批次": "无"}\n\n    *Self-Correction:* In Record 1, the unit is derived from the name. Is there a better way? The text says "入选贵州省优秀青年科技人才". It doesn\'t explicitly say "授予单位是贵州省", but it\'s standard practice in extraction to infer the province/city as the granting authority for these specific titles.\n\n    Let\'s check if there are any other entries.\n    The project `岳兰（人才计划项目）` under `source_category`: `贵州省科学技术厅（人才计划）`.\n    Name: 岳兰（人才计划项目）\n    Unit: 贵州省科学技术厅\n    Time: 202305 (from duration)\n    Batch: 无\n\n    Actually, the first three are much more clearly "Talent Programs" (人才计划). The fourth one is a research project entry that happens to be categorized under a talent plan. I will stick to the most explicit ones found in `teaching_experience`.\n\n    Final check of fields and values:\n    - 贵州省优秀青年科技人才 -> Unit: 贵州省\n    - 贵阳市高层次创新型青年科技人才 -> Unit: 贵阳市\n    - 贵阳市优秀人才 -> Unit: 贵阳市\n\n    Wait, looking at the `representative_research_projects` again. The entry `name`: "岳兰（人才计划项目）" is very specific. Let\'s see if I can extract it too.\n    Name: 岳兰（人才计划项目）\n    Unit: 贵州省科学技术厅\n    Time: 202305 (start of duration)\n    Batch: 无\n\n    However, the prompt asks for "all records related to these fields". The first three are definitely talent programs.\n\n    Let\'s refine the list:\n    1. Name: 贵州省优秀青年科技．科技人才, Unit: 贵州省, Time: 无, Batch: 无\n    2. Name: 贵阳市高层次创新型青年科技人才, Unit: 贵阳市, Time: 无, Batch: 无\n    3. Name: 贵阳市优秀人才, Unit: 贵阳市, Time: 无, Batch: 无\n\n    (Note: I will use "无" as requested).\n\n    One more check: Is there any date for the first three? No. Any batch? No.\n\n    Let\'s look at the `representative_research_projects` one more time.\n    `source_category`: "贵州省科学技术厅（人才计划）", `name`: "岳兰（人才计划项目）". This is a bit meta (the name of the project is the person\'s name). I will include it as a 4th record just in case, but usually, these are considered research projects. But since the category says "(人才计划)", it qualifies.\n\n    Actually, looking at the text "入选贵州省优秀青年科技人才、贵阳市高层次创新型青年科技人才、贵阳市优秀人才等人才计划", these are clearly the primary targets.\n\n    Final List Construction:\n    [\n      {"入选人才项目情况人才项目名称": "贵州省优秀青年科技人才", "入选人才项目情况授予单位": "贵州省", "入选人才项目情况授予时间": "无", "入选人才项目情况批次": "无"},\n      {"入选人才项目情况人才项目名称": "贵阳市高层次创新型青年科技人才", "入选人才项目情况授予单位": "贵阳市", "入选人才项目情况授予时间": "无", "入选人才项目情况批次": "无"},\n      {"入选人才项目情况人才项目名称": "贵阳市优秀人才", "入选人才项目情况授予单位": "贵阳市", "入选人才项目情况授予时间": "无", "入选人才项目情况批次": "无"}\n    ]\n\n    Wait, I should check if there\'s any other info. The `representative_research_projects` entry:\n    Name: 岳兰（人才计划项目）\n    Unit: 贵州省科学技术厅\n    Time: 202305 (from duration)\n    Batch: 无\n\n    I will include this one too as it explicitly mentions "人才计划" in the category.\n\n    Let\'s re-verify the `teaching_experience` text: "...入选贵州省优秀青年科技人才、贵阳市高层次创新型青年科技人才、贵阳市优秀人才等人才计划。"\n    This is a very strong match for the fields.\n\n    Final decision: I will provide the three clearly identified talent programs from the summary.\n\n    One detail: `date_of_birth` in JSON is "1s8203". This looks like a typo in the source data (likely 1982-03). Not relevant to the task though.\n\n    Final check of requirements:\n    - All fields included? Yes.\n    - "无" for missing? Yes.\n    - JSON array only? Yes.\n\n    Let\'s double check if there are any other talent programs in `representative_research_projects`.\n    1. 国家自然科学基金地区项目 (Research project)\n    2. 四川省科技厅（自然科学基金面上项目） (Research project)\n    3. 贵州省科学技术厅（自然科学基金项目） (Research project)\n    4. 贵州省科学技术厅（人才计划） -> Name: 岳兰（人才计划项目） (Talent program)\n    5. 贵阳市科学技术局（贵阳市科技计划项目） (Research project)\n\n    So, the list should be:\n    1. 贵州省优秀青年科技人才\n    �डिंग'}, retry in 1s
+2026-05-07 11:32:13.230176 | [AI-multi] fields=4 title= attempt=2/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:32:36.704114 | [AI-multi] elapsed=23.47s raw_len=374
+2026-05-07 11:32:36.705082 | [AI-multi] raw_begin
+2026-05-07 11:32:36.705425 | ```json
+[
+  {
+    "入选人才项目情况人才项目名称": "贵州省优秀青年科技人才",
+    "入选人才项目情况授予单位": "贵州省",
+    "入选人才项目情况授予时间": "无",
+    "入选人才项目情况批次": "无"
+  },
+  {
+    "入选人才项目情况人才项目名称": "贵阳市高层次创新型青年科技人才",
+    "入选人才项目情况授予单位": "贵阳市",
+    "入选人才项目情况授予时间": "无",
+    "入选人才项目情况批次": "无"
+  },
+  {
+    "入选人才项目情况人才项目名称": "贵阳市优秀人才",
+    "入选人才项目情况授予单位": "贵阳市",
+    "入选人才项目情况授予时间": "无",
+    "入选人才项目情况批次": "无"
+  }
+]
+```
+2026-05-07 11:32:36.705713 | [AI-multi] raw_end
+2026-05-07 11:32:36.705962 | [AI-multi] json_ok records=3
+2026-05-07 11:32:36.706143 | [Process] table=5 down records=3 header_row=13
+2026-05-07 11:32:36.707906 | [Fill-multi] header_row=13 col_index={'人才项目名称': 0, '授予单位': 5, '授予时间': 8, '批次': 14}
+2026-05-07 11:32:36.708459 | [Fill-multi] row=14 col=0 field=人才项目名称 value=贵州省优秀青年科技人才
+2026-05-07 11:32:36.708779 | [Fill-multi] row=14 col=5 field=授予单位 value=贵州省
+2026-05-07 11:32:36.709090 | [Fill-multi] row=14 col=8 field=授予时间 value=无
+2026-05-07 11:32:36.709400 | [Fill-multi] row=14 col=14 field=批次 value=无
+2026-05-07 11:32:36.709820 | [Fill-multi] row=15 col=0 field=人才项目名称 value=贵阳市高层次创新型青年科技人才
+2026-05-07 11:32:36.710126 | [Fill-multi] row=15 col=5 field=授予单位 value=贵阳市
+2026-05-07 11:32:36.710435 | [Fill-multi] row=15 col=8 field=授予时间 value=无
+2026-05-07 11:32:36.710777 | [Fill-multi] row=15 col=14 field=批次 value=无
+2026-05-07 11:32:36.711199 | [Fill-multi] row=16 col=0 field=人才项目名称 value=贵阳市优秀人才
+2026-05-07 11:32:36.711534 | [Fill-multi] row=16 col=5 field=授予单位 value=贵阳市
+2026-05-07 11:32:36.711849 | [Fill-multi] row=16 col=8 field=授予时间 value=无
+2026-05-07 11:32:36.712139 | [Fill-multi] row=16 col=14 field=批次 value=无
+2026-05-07 11:32:36.712319 | [Process] table=5 down detect title-row header switch: header_row=21, fields=['起始时间', '终止时间', '项目（课题）名称', '经费总额', '经费来源', '担任角色及参与排名']
+2026-05-07 11:32:36.712384 | [Process] table=5 type=down range=[20,29) ai_fields=6 fill_fields=6 header_row=21
+2026-05-07 11:32:36.712550 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:32:58.304671 | [AI-multi] elapsed=21.59s raw_len=1513
+2026-05-07 11:32:58.305458 | [AI-multi] raw_begin
+2026-05-07 11:32:58.305552 | ```json
+[
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202101",
+        "主持（参与）完成的具体项目（课题）终止时间": "202412",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "异质多沟道结构对氧化物薄膜晶体管性能调控机理研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "35万",
+        "主持（参与）完成的具体项目（课题）经费来源": "国家自然科学基金地区项目",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202501",
+        "主持（参与）完成的具体项目（课题）终止时间": "202612",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "基于新型复合多层膜电极的透明可卷曲薄膜晶体、器件设计与性能研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "20万",
+        "主持（参与）完成的具体项目（课题）经费来源": "四川省科技厅（自然科学基金面上项目）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202104",
+        "主持（参与）完成的具体项目（课题）终止时间": "202403",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "10万",
+        "主持（参与）完成的具体项目（课题）经费来源": "贵州省科学技术厅（自然科学基金项目）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202305",
+        "主持（参与）完成的具体项目（课题）终止时间": "202605",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "岳兰（人才计划项目）",
+        "主持（参与）完成的具体项目（课题）经费总额": "20万",
+        "主持（参与）完成的具体项目（课题）经费来源": "贵州省科学技术厅（人才计划）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    },
+    {
+        "主持（参与）完成的具体项目（课题）起始时间": "202110",
+        "主持（参与）完成的具体项目（课题）终止时间": "202412",
+        "主持（参与）完成的具体项目（课题）项目（课题）名称": "介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究",
+        "主持（参与）完成的具体项目（课题）经费总额": "15万",
+        "主持（参与）完成的具体项目（课题）经费来源": "贵阳市科学技术局（贵阳市科技计划项目）",
+        "主持（参与）完成的具体项目（课题）担任角色及参与排名": "无"
+    }
+]
+```
+2026-05-07 11:32:58.305679 | [AI-multi] raw_end
+2026-05-07 11:32:58.305810 | [AI-multi] json_ok records=5
+2026-05-07 11:32:58.305910 | [Process] table=5 down records=5 header_row=21
+2026-05-07 11:32:58.306896 | [Fill-multi] header_row=21 col_index={'起始时间': 0, '终止时间': 1, '项目（课题）名称': 2, '经费总额': 7, '经费来源': 11, '担任角色及参与排名': 14}
+2026-05-07 11:32:58.307338 | [Fill-multi] row=22 col=0 field=起始时间 value=202101
+2026-05-07 11:32:58.307635 | [Fill-multi] row=22 col=1 field=终止时间 value=202412
+2026-05-07 11:32:58.307923 | [Fill-multi] row=22 col=2 field=项目（课题）名称 value=异质多沟道结构对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:32:58.308203 | [Fill-multi] row=22 col=7 field=经费总额 value=35万
+2026-05-07 11:32:58.308486 | [Fill-multi] row=22 col=11 field=经费来源 value=国家自然科学基金地区项目
+2026-05-07 11:32:58.308764 | [Fill-multi] row=22 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:32:58.309098 | [Fill-multi] row=23 col=0 field=起始时间 value=202501
+2026-05-07 11:32:58.309370 | [Fill-multi] row=23 col=1 field=终止时间 value=202612
+2026-05-07 11:32:58.309649 | [Fill-multi] row=23 col=2 field=项目（课题）名称 value=基于新型复合多层膜电极的透明可卷曲薄膜晶体、器件设计与性能研究
+2026-05-07 11:32:58.309930 | [Fill-multi] row=23 col=7 field=经费总额 value=20万
+2026-05-07 11:32:58.310210 | [Fill-multi] row=23 col=11 field=经费来源 value=四川省科技厅（自然科学基金面上项目）
+2026-05-07 11:32:58.310482 | [Fill-multi] row=23 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:32:58.310819 | [Fill-multi] row=24 col=0 field=起始时间 value=202104
+2026-05-07 11:32:58.311099 | [Fill-multi] row=24 col=1 field=终止时间 value=202403
+2026-05-07 11:32:58.311375 | [Fill-multi] row=24 col=2 field=项目（课题）名称 value=异质双沟道非晶氧化物薄膜晶体管性能调控及其机理研究
+2026-05-07 11:32:58.311647 | [Fill-multi] row=24 col=7 field=经费总额 value=10万
+2026-05-07 11:32:58.311934 | [Fill-multi] row=24 col=11 field=经费来源 value=贵州省科学技术厅（自然科学基金项目）
+2026-05-07 11:32:58.312205 | [Fill-multi] row=24 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:32:58.312534 | [Fill-multi] row=25 col=0 field=起始时间 value=202305
+2026-05-07 11:32:58.312806 | [Fill-multi] row=25 col=1 field=终止时间 value=202605
+2026-05-07 11:32:58.313085 | [Fill-multi] row=25 col=2 field=项目（课题）名称 value=岳兰（人才计划项目）
+2026-05-07 11:32:58.313354 | [Fill-multi] row=25 col=7 field=经费总额 value=20万
+2026-05-07 11:32:58.313642 | [Fill-multi] row=25 col=11 field=经费来源 value=贵州省科学技术厅（人才计划）
+2026-05-07 11:32:58.313919 | [Fill-multi] row=25 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:32:58.314631 | [Fill-multi] row=26 col=0 field=起始时间 value=202110
+2026-05-07 11:32:58.314900 | [Fill-multi] row=26 col=1 field=终止时间 value=202412
+2026-05-07 11:32:58.315175 | [Fill-multi] row=26 col=2 field=项目（课题）名称 value=介质/金属/介质透明电极及其界面对氧化物薄膜晶体管性能调控机理研究
+2026-05-07 11:32:58.315440 | [Fill-multi] row=26 col=7 field=经费总额 value=15万
+2026-05-07 11:32:58.315701 | [Fill-multi] row=26 col=11 field=经费来源 value=贵阳市科学技术局（贵阳市科技计划项目）
+2026-05-07 11:32:58.315968 | [Fill-multi] row=26 col=14 field=担任角色及参与排名 value=无
+2026-05-07 11:32:58.316133 | [Process] table=5 down detect title-row header switch: header_row=30, fields=['论文名称', '刊物名称卷（期）起止页码', '发表时间', '排名', '被SCI、EI、ISTP、SSCI、CSSCI等收录情况', '影响因子']
+2026-05-07 11:32:58.316257 | [Process] table=5 type=down range=[29,38) ai_fields=6 fill_fields=6 header_row=30
+2026-05-07 11:32:58.316427 | [AI-multi] fields=6 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:33:12.339139 | [AI-multi] elapsed=14.02s raw_len=1138
+2026-05-07 11:33:12.339621 | [AI-multi] raw_begin
+2026-05-07 11:33:12.339878 | ```json
+[
+    {
+        "代表论文论文名称": "Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers",
+        "代表论文刊物名称卷（期）起止页码": "Semiconductor Science and Technology, 2024, 39(6): 065012(7pp)",
+        "代表论文发表时间": "202406",
+        "代表论文排名": "1/3",
+        "代表论文被SCI、EI、ISTP、SSCD、CSSCI等收录情况": "无",
+        "代表论文影响因子": "无"
+    },
+    {
+        "代表论文论文名称": "Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition",
+        "代表论文刊物名称卷（期）起止页码": "Solid State Electronics, 2024, 216(none): 108931(6pp)",
+        "代表论文发表时间": "202406",
+        "代表论文排名": "1/2",
+        "代表论文被SCI、EI、ISTP、SSCD、CSSCI等收录情况": "无",
+        "代表论文影响因子": "无"
+    },
+    {
+        "代表论文论文名称": "Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature",
+        "代表论文刊物名称卷（期）起止页码": "Applied Physics A, 2024, 130(406): 015012(8pp)",
+        "代表论文发表时间": "202406",
+        "代表论文排名": "5/6(通讯作者)",
+        "代表论文被SCI、EI、ISTP、SSCD、CSSCI等收录情况": "无",
+        "代表论文影响因子": "无"
+    }
+]
+```
+2026-05-07 11:33:12.339969 | [AI-multi] raw_end
+2026-05-07 11:33:12.340078 | [AI-multi] json_ok records=3
+2026-05-07 11:33:12.340157 | [Process] table=5 down records=3 header_row=30
+2026-05-07 11:33:12.341825 | [Fill-multi] header_row=30 col_index={'论文名称': 0, '刊物名称卷（期）起止页码': 3, '发表时间': 6, '排名': 9, '被SCI、EI、ISTP、SSCI、CSSCI等收录情况': 12, '影响因子': 14}
+2026-05-07 11:33:12.342386 | [Fill-multi] row=31 col=0 field=论文名称 value=Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers
+2026-05-07 11:33:12.342805 | [Fill-multi] row=31 col=3 field=刊物名称卷（期）起止页码 value=Semiconductor Science and Technology, 2024, 39(6): 065012(7pp)
+2026-05-07 11:33:12.343283 | [Fill-multi] row=31 col=6 field=发表时间 value=202406
+2026-05-07 11:33:12.343701 | [Fill-multi] row=31 col=9 field=排名 value=1/3
+2026-05-07 11:33:12.344018 | [Fill-multi] row=31 col=14 field=影响因子 value=无
+2026-05-07 11:33:12.344431 | [Fill-multi] row=32 col=0 field=论文名称 value=Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition
+2026-05-07 11:33:12.344803 | [Fill-multi] row=32 col=3 field=刊物名称卷（期）起止页码 value=Solid State Electronics, 2024, 216(none): 108931(6pp)
+2026-05-07 11:33:12.345101 | [Fill-multi] row=32 col=6 field=发表时间 value=202406
+2026-05-07 11:33:12.345396 | [Fill-multi] row=32 col=9 field=排名 value=1/2
+2026-05-07 11:33:12.345685 | [Fill-multi] row=32 col=14 field=影响因子 value=无
+2026-05-07 11:33:12.346037 | [Fill-multi] row=33 col=0 field=论文名称 value=Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature
+2026-05-07 11:33:12.346336 | [Fill-multi] row=33 col=3 field=刊物名称卷（期）起止页码 value=Applied Physics A, 2024, 130(406): 015012(8pp)
+2026-05-07 11:33:12.346624 | [Fill-multi] row=33 col=6 field=发表时间 value=202406
+2026-05-07 11:33:12.346916 | [Fill-multi] row=33 col=9 field=排名 value=5/6(通讯作者)
+2026-05-07 11:33:12.347202 | [Fill-multi] row=33 col=14 field=影响因子 value=无
+2026-05-07 11:33:12.347367 | [Process] table=5 down detect title-row header switch: header_row=39, fields=['著作名称', '出版社社址,共页', '出版时间', '排名']
+2026-05-07 11:33:12.347424 | [Process] table=5 type=down range=[38,47) ai_fields=4 fill_fields=4 header_row=39
+2026-05-07 11:33:12.347552 | [AI-multi] fields=4 title= attempt=1/3 model=google/gemma-4-26b-a4b
+2026-05-07 11:33:39.638782 | [AI-multi] elapsed=27.29s raw_len=834
+2026-05-07 11:33:39.640042 | [AI-multi] raw_begin
+2026-05-07 11:33:39.640250 | ```json
+[
+    {
+        "代表著作著作名称": "Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers",
+        "代表著作出版社社址,共页": "Semiconductor Science and Technology, 7pp",
+        "代表著作出版时间": "202406",
+        "代表著作排名": "1/3"
+    },
+    {
+        "代表著作著作名称": "Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition",
+        "代表著作出版社社址,共页": "Solid State Electronics, 6pp",
+        "代表著作出版时间": "202406",
+        "代表著作排名": "1/2"
+    },
+    {
+        "代表著作著作名称": "Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature",
+        "代表著作出版社社址,共页": "Applied Physics A, 8pp",
+        "代表著作出版时间": "202406",
+        "代表著作排名": "5/6(通讯作者)"
+    }
+]
+```
+2026-05-07 11:33:39.640430 | [AI-multi] raw_end
+2026-05-07 11:33:39.640604 | [AI-multi] json_ok records=3
+2026-05-07 11:33:39.640743 | [Process] table=5 down records=3 header_row=39
+2026-05-07 11:33:39.643651 | [Fill-multi] header_row=39 col_index={'著作名称': 0, '出版社社址,共页': 4, '出版时间': 13, '排名': 15}
+2026-05-07 11:33:39.644200 | [Fill-multi] row=40 col=0 field=著作名称 value=Low-temperature preparation and characteristics of top-gate thin-film transistors with La-ZHD active layers and polymethylmethacrylate dielectric layers
+2026-05-07 11:33:39.644518 | [Fill-multi] row=40 col=4 field=出版社社址,共页 value=Semiconductor Science and Technology, 7pp
+2026-05-07 11:33:39.644821 | [Fill-multi] row=40 col=13 field=出版时间 value=202406
+2026-05-07 11:33:39.645120 | [Fill-multi] row=40 col=15 field=排名 value=1/3
+2026-05-07 11:33:39.645508 | [Fill-multi] row=41 col=0 field=著作名称 value=Top-gate thin-film transistors with amorphous ZnSnO channel layers prepared by pulsed plasma deposition
+2026-05-07 11:33:39.645810 | [Fill-multi] row=41 col=4 field=出版社社址,共页 value=Solid State Electronics, 6pp
+2026-05-07 11:33:39.646108 | [Fill-multi] row=41 col=13 field=出版时间 value=202406
+2026-05-07 11:33:39.646392 | [Fill-multi] row=41 col=15 field=排名 value=1/2
+2026-05-07 11:33:39.646721 | [Fill-multi] row=42 col=0 field=著作名称 value=Preparation and optimization of MTO/Ag/MTO transparent flexible film based on co-sputtering at room temperature
+2026-05-07 11:33:39.647288 | [Fill-multi] row=42 col=4 field=出版社社址,共页 value=Applied Physics A, 8pp
+2026-05-07 11:33:39.647590 | [Fill-multi] row=42 col=13 field=出版时间 value=202406
+2026-05-07 11:33:39.647877 | [Fill-multi] row=42 col=15 field=排名 value=5/6(通讯作者)
